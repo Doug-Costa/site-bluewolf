@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Blue Wolf Physiotherapy & Recovery - Em breve um novo conceito em fisioterapia e recovery avançado.">
+    <title>Blue Wolf | Em Construção</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for social icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background-color: var(--wolf-dark);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Background Glow Effect */
+        .bg-glow {
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, var(--wolf-blue) 0%, rgba(0, 191, 255, 0) 70%);
+            opacity: 0.15;
+            filter: blur(80px);
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 1;
+            pointer-events: none;
+            animation: pulseGlow 8s infinite alternate ease-in-out;
+        }
+
+        @keyframes pulseGlow {
+            0% { transform: translate(-50%, -50%) scale(1); opacity: 0.1; }
+            100% { transform: translate(-50%, -50%) scale(1.2); opacity: 0.2; }
+        }
+
+        /* Container */
+        .coming-soon-container {
+            position: relative;
+            z-index: 10;
+            max-width: 600px;
+            width: 90%;
+            text-align: center;
+            padding: 3.5rem 2.5rem;
+        }
+
+        /* Logo Animation */
+        .logo-container {
+            margin-bottom: 3rem;
+            display: flex;
+            justify-content: center;
+            animation: fadeInDown 1s ease-out;
+        }
+
+        /* Badge */
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(0, 191, 255, 0.1);
+            border: 1px solid rgba(0, 191, 255, 0.3);
+            color: var(--wolf-blue);
+            padding: 0.5rem 1.5rem;
+            border-radius: 100px;
+            font-family: var(--font-headings);
+            font-weight: 700;
+            font-size: 0.85rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            margin-bottom: 2rem;
+            animation: fadeInUp 1s ease-out 0.2s both;
+        }
+
+        .status-badge .dot {
+            width: 8px;
+            height: 8px;
+            background-color: var(--wolf-blue);
+            border-radius: 50%;
+            box-shadow: 0 0 10px var(--wolf-blue);
+            animation: blink 1.5s infinite;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 1; }
+        }
+
+        /* Typography */
+        .title {
+            font-size: 3rem;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            font-style: italic;
+            animation: fadeInUp 1s ease-out 0.4s both;
+        }
+
+        .title span {
+            color: var(--wolf-blue);
+            text-shadow: 0 0 20px rgba(0, 191, 255, 0.4);
+        }
+
+        .subtitle {
+            color: #CCCCCC;
+            font-size: 1.1rem;
+            margin-bottom: 3rem;
+            line-height: 1.6;
+            animation: fadeInUp 1s ease-out 0.6s both;
+        }
+
+        /* WhatsApp Button Override */
+        .btn-whatsapp {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.8rem;
+            background-color: var(--wolf-blue);
+            color: #000000;
+            font-family: var(--font-headings);
+            font-weight: 900;
+            font-style: italic;
+            padding: 1.2rem 2.5rem;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            animation: fadeInUp 1s ease-out 0.8s both;
+            box-shadow: 0 4px 15px rgba(0, 191, 255, 0.3);
+        }
+
+        .btn-whatsapp:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 0 30px var(--wolf-blue);
+            background-color: var(--wolf-blue-hover);
+        }
+
+        .btn-whatsapp i {
+            font-size: 1.4rem;
+        }
+
+        /* Social Links */
+        .social-links {
+            margin-top: 3rem;
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            animation: fadeInUp 1s ease-out 1s both;
+        }
+
+        .social-icon {
+            color: #888888;
+            font-size: 1.5rem;
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+
+        .social-icon:hover {
+            color: var(--wolf-blue);
+            transform: translateY(-3px);
+        }
+
+        /* Footer */
+        .footer-text {
+            position: absolute;
+            bottom: 2rem;
+            left: 0;
+            width: 100%;
+            text-align: center;
+            color: #555555;
+            font-size: 0.85rem;
+            z-index: 10;
+            animation: fadeIn 1s ease-out 1.2s both;
+        }
+
+        /* Animations */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .title { font-size: 2.2rem; }
+            .coming-soon-container { padding: 2rem 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Ambient Glow -->
+    <div class="bg-glow"></div>
+
+    <!-- Main Content -->
+    <div class="coming-soon-container glass-card">
+        
+        <!-- Logo -->
+        <div class="logo-container">
+            <a href="#" class="logo" style="display: flex; align-items: center; gap: 0.8rem;">
+                <img src="assets/logo.png" alt="Blue Wolf Logo" style="height: 50px; width: auto;">
+                <div style="display: flex; flex-direction: column; line-height: 0.9; font-family: var(--font-headings); font-style: italic; font-weight: 900; text-align: left;">
+                    <span style="color: #FFFFFF; font-size: 1.5rem;">BLUE</span>
+                    <span style="color: var(--wolf-blue); font-size: 1.5rem;">WOLF</span>
+                </div>
+            </a>
+        </div>
+
+        <!-- Status Badge -->
+        <div class="status-badge">
+            <span class="dot"></span>
+            Em Construção
+        </div>
+
+        <!-- Heading -->
+        <h1 class="title">
+            PREPARANDO O MELHOR PARA A SUA <br><span>PERFORMANCE</span>
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="subtitle">
+            Estamos atualizando nossa plataforma para oferecer a você a melhor experiência em fisioterapia e recovery esportivo de elite.
+        </p>
+
+        <!-- CTA Button -->
+        <button class="btn-whatsapp" onclick="window.open('https://wa.me/5511922928000?text=Olá!+Gostaria+de+informações+sobre+os+serviços+da+Blue+Wolf.', '_blank')">
+            <i class="fab fa-whatsapp"></i>
+            Falar no WhatsApp
+        </button>
+
+        <!-- Social Links -->
+        <div class="social-links">
+            <a href="https://www.instagram.com/physio.bluewolf?igsh=ODZvaTQ0ZThrNGxm" target="_blank" class="social-icon" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://wa.me/5511922928000" target="_blank" class="social-icon" aria-label="WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="https://maps.google.com/?q=Riplay+Granja+Viana" target="_blank" class="social-icon" aria-label="Localização">
+                <i class="fas fa-map-marker-alt"></i>
+            </a>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer-text">
+        &copy; 2026 Blue Wolf Performance & Recovery. Todos os direitos reservados.
+    </div>
+
+</body>
+</html>
