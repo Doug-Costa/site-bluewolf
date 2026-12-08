@@ -296,7 +296,7 @@ img {
     margin-bottom: 1.25rem;
 }
 
-.mobile-nav a {
+.mobile-nav ul a {
     display: flex;
     align-items: center;
     min-height: 48px;
@@ -306,8 +306,8 @@ img {
     border-bottom: 1px solid rgba(255, 255, 255, 0.06);
 }
 
-.mobile-nav a:hover,
-.mobile-nav a[aria-current="page"] {
+.mobile-nav ul a:hover,
+.mobile-nav ul a[aria-current="page"] {
     color: var(--wolf-blue);
 }
 
@@ -1368,8 +1368,24 @@ img {
         padding: 2.25rem 1.35rem;
     }
 
+    .cta-group .cta-button,
+    .cta-group .secondary-button {
+        width: 100%;
+    }
+
+    .hero-nap-item {
+        justify-content: center;
+        text-align: center;
+    }
+
     .floating-actions {
-        bottom: 1rem;
-        right: 1rem;
+        bottom: 0.9rem;
+        right: 0.9rem;
+    }
+
+    .sticky-whatsapp,
+    .sticky-phone {
+        width: 50px;
+        height: 50px;
     }
 }
