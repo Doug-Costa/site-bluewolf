@@ -3,265 +3,557 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Blue Wolf Physiotherapy & Recovery - Em breve um novo conceito em fisioterapia e recovery avançado.">
-    <title>Blue Wolf | Em Construção</title>
+    <title>Fisioterapia, Quiropraxia e Recovery em Cotia | Blue Wolf</title>
+    <meta name="description" content="Fisioterapia, quiropraxia, recovery e preparação física na Granja Viana, Cotia. Avaliação individual na Estrada da Aldeia, 699. Agende no WhatsApp.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.physiobluewolf.com.br/">
+
+    <!-- Open Graph & Twitter Card -->
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Blue Wolf Physiotherapy &amp; Recovery">
+    <meta property="og:title" content="Fisioterapia, Quiropraxia e Recovery em Cotia | Blue Wolf">
+    <meta property="og:description" content="Fisioterapia, quiropraxia, recovery e preparação física na Granja Viana, Cotia. Avaliação individual na Estrada da Aldeia, 699. Agende no WhatsApp.">
+    <meta property="og:url" content="https://www.physiobluewolf.com.br/">
+    <meta property="og:image" content="https://www.physiobluewolf.com.br/assets/img/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Fisioterapia, Quiropraxia e Recovery em Cotia | Blue Wolf">
+    <meta name="twitter:description" content="Fisioterapia, quiropraxia, recovery e preparação física na Granja Viana, Cotia. Avaliação individual na Estrada da Aldeia, 699. Agende no WhatsApp.">
+    <meta name="twitter:image" content="https://www.physiobluewolf.com.br/assets/img/og-image.jpg">
+
+    <!-- Icons -->
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:ital,wght@0,700;0,900;1,700;1,900&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
     <link rel="stylesheet" href="style.css">
-    <!-- Font Awesome for social icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <style>
-        body {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 100vh;
-            background-color: var(--wolf-dark);
-            position: relative;
-            overflow: hidden;
-        }
-
-        /* Background Glow Effect */
-        .bg-glow {
-            position: absolute;
-            width: 600px;
-            height: 600px;
-            background: radial-gradient(circle, var(--wolf-blue) 0%, rgba(0, 191, 255, 0) 70%);
-            opacity: 0.15;
-            filter: blur(80px);
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            z-index: 1;
-            pointer-events: none;
-            animation: pulseGlow 8s infinite alternate ease-in-out;
-        }
-
-        @keyframes pulseGlow {
-            0% { transform: translate(-50%, -50%) scale(1); opacity: 0.1; }
-            100% { transform: translate(-50%, -50%) scale(1.2); opacity: 0.2; }
-        }
-
-        /* Container */
-        .coming-soon-container {
-            position: relative;
-            z-index: 10;
-            max-width: 600px;
-            width: 90%;
-            text-align: center;
-            padding: 3.5rem 2.5rem;
-        }
-
-        /* Logo Animation */
-        .logo-container {
-            margin-bottom: 3rem;
-            display: flex;
-            justify-content: center;
-            animation: fadeInDown 1s ease-out;
-        }
-
-        /* Badge */
-        .status-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            background: rgba(0, 191, 255, 0.1);
-            border: 1px solid rgba(0, 191, 255, 0.3);
-            color: var(--wolf-blue);
-            padding: 0.5rem 1.5rem;
-            border-radius: 100px;
-            font-family: var(--font-headings);
-            font-weight: 700;
-            font-size: 0.85rem;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            margin-bottom: 2rem;
-            animation: fadeInUp 1s ease-out 0.2s both;
-        }
-
-        .status-badge .dot {
-            width: 8px;
-            height: 8px;
-            background-color: var(--wolf-blue);
-            border-radius: 50%;
-            box-shadow: 0 0 10px var(--wolf-blue);
-            animation: blink 1.5s infinite;
-        }
-
-        @keyframes blink {
-            0%, 100% { opacity: 0.3; }
-            50% { opacity: 1; }
-        }
-
-        /* Typography */
-        .title {
-            font-size: 3rem;
-            line-height: 1.1;
-            margin-bottom: 1.5rem;
-            font-style: italic;
-            animation: fadeInUp 1s ease-out 0.4s both;
-        }
-
-        .title span {
-            color: var(--wolf-blue);
-            text-shadow: 0 0 20px rgba(0, 191, 255, 0.4);
-        }
-
-        .subtitle {
-            color: #CCCCCC;
-            font-size: 1.1rem;
-            margin-bottom: 3rem;
-            line-height: 1.6;
-            animation: fadeInUp 1s ease-out 0.6s both;
-        }
-
-        /* WhatsApp Button Override */
-        .btn-whatsapp {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.8rem;
-            background-color: var(--wolf-blue);
-            color: #000000;
-            font-family: var(--font-headings);
-            font-weight: 900;
-            font-style: italic;
-            padding: 1.2rem 2.5rem;
-            border-radius: 8px;
-            font-size: 1.1rem;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            border: none;
-            cursor: pointer;
-            transition: var(--transition-smooth);
-            animation: fadeInUp 1s ease-out 0.8s both;
-            box-shadow: 0 4px 15px rgba(0, 191, 255, 0.3);
-        }
-
-        .btn-whatsapp:hover {
-            transform: translateY(-3px) scale(1.02);
-            box-shadow: 0 0 30px var(--wolf-blue);
-            background-color: var(--wolf-blue-hover);
-        }
-
-        .btn-whatsapp i {
-            font-size: 1.4rem;
-        }
-
-        /* Social Links */
-        .social-links {
-            margin-top: 3rem;
-            display: flex;
-            justify-content: center;
-            gap: 1.5rem;
-            animation: fadeInUp 1s ease-out 1s both;
-        }
-
-        .social-icon {
-            color: #888888;
-            font-size: 1.5rem;
-            transition: color 0.3s ease, transform 0.3s ease;
-        }
-
-        .social-icon:hover {
-            color: var(--wolf-blue);
-            transform: translateY(-3px);
-        }
-
-        /* Footer */
-        .footer-text {
-            position: absolute;
-            bottom: 2rem;
-            left: 0;
-            width: 100%;
-            text-align: center;
-            color: #555555;
-            font-size: 0.85rem;
-            z-index: 10;
-            animation: fadeIn 1s ease-out 1.2s both;
-        }
-
-        /* Animations */
-        @keyframes fadeInDown {
-            from { opacity: 0; transform: translateY(-20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        @keyframes fadeInUp {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; }
-            to { opacity: 1; }
-        }
-
-        /* Responsive */
-        @media (max-width: 768px) {
-            .title { font-size: 2.2rem; }
-            .coming-soon-container { padding: 2rem 1rem; }
-        }
-    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "PhysicalTherapy",
+    "LocalBusiness"
+  ],
+  "@id": "https://www.physiobluewolf.com.br/#clinica",
+  "name": "Blue Wolf Physiotherapy & Recovery",
+  "description": "Clínica de fisioterapia, quiropraxia, recovery esportivo e preparação física na Granja Viana, em Cotia (SP).",
+  "url": "https://www.physiobluewolf.com.br/",
+  "telephone": "+55 11 92292-8000",
+  "image": "https://www.physiobluewolf.com.br/assets/img/og-image.jpg",
+  "logo": "https://www.physiobluewolf.com.br/assets/img/logo.webp",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Estrada da Aldeia, 699 - Granja Viana",
+    "addressLocality": "Cotia",
+    "addressRegion": "SP",
+    "addressCountry": "BR"
+  },
+  "openingHoursSpecification": [
+    {
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "08:00",
+      "closes": "12:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Cotia"
+    },
+    {
+      "@type": "Place",
+      "name": "Granja Viana"
+    },
+    {
+      "@type": "City",
+      "name": "Vargem Grande Paulista"
+    },
+    {
+      "@type": "City",
+      "name": "Embu das Artes"
+    },
+    {
+      "@type": "City",
+      "name": "Itapevi"
+    },
+    {
+      "@type": "City",
+      "name": "Carapicuíba"
+    },
+    {
+      "@type": "City",
+      "name": "Barueri"
+    },
+    {
+      "@type": "City",
+      "name": "Jandira"
+    },
+    {
+      "@type": "City",
+      "name": "Santana de Parnaíba"
+    }
+  ],
+  "medicalSpecialty": "PhysicalTherapy",
+  "sameAs": [
+    "https://www.instagram.com/physio.bluewolf",
+    "https://www.google.com/maps/search/?api=1&query=Estrada+da+Aldeia,+699,+Granja+Viana,+Cotia+-+SP"
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Onde fica a clínica Blue Wolf em Cotia?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Blue Wolf Physiotherapy & Recovery fica na Estrada da Aldeia, 699, no bairro Granja Viana, em Cotia/SP, com fácil acesso pela Rodovia Raposo Tavares para moradores de Cotia e cidades vizinhas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quais serviços a Blue Wolf oferece?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oferecemos fisioterapia ortopédica e esportiva, quiropraxia, recovery esportivo (recuperação pós-treino com botas de compressão pneumática, banheira de gelo e eletroestimulação) e preparação física diária das 8h às 12h."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Preciso ser atleta de alto rendimento para agendar atendimento?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Atendemos tanto praticantes de esportes e corredores quanto pessoas que sentem dor lombar, dor no pescoço, rigidez postural, estão em reabilitação pós-operatória ou querem iniciar fortalecimento com orientação profissional."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como funciona a primeira avaliação?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Na primeira consulta, o profissional ouve sua queixa e rotina, realiza testes de movimento, força e mobilidade e define uma conduta individualizada. Caso identifique necessidade de acompanhamento com outro especialista, o paciente é orientado com transparência."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual é o horário da preparação física e como agendar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A preparação física acontece todos os dias, das 8h às 12h. Para fisioterapia, quiropraxia e recovery esportivo, os atendimentos são com hora marcada via WhatsApp (11) 92292-8000."
+      }
+    }
+  ]
+}
+    </script>
 </head>
 <body>
+    <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
 
-    <!-- Ambient Glow -->
-    <div class="bg-glow"></div>
+    <header id="header" class="site-header">
+        <div class="nav-container">
+            <a href="./" class="logo" aria-label="Blue Wolf — Página inicial">
+                <img src="assets/img/logo.webp" alt="Logo Blue Wolf Physiotherapy &amp; Recovery" width="206" height="240" fetchpriority="high">
+                <span class="logo-wordmark">
+                    <span class="logo-wordmark-top">BLUE</span>
+                    <span class="logo-wordmark-bottom">WOLF</span>
+                </span>
+            </a>
 
-    <!-- Main Content -->
-    <div class="coming-soon-container glass-card">
+            <nav class="main-nav" aria-label="Navegação principal">
+                <ul class="nav-links">
+                    <li><a href="fisioterapia/">Fisioterapia</a></li>
+<li><a href="quiropraxia/">Quiropraxia</a></li>
+<li><a href="recovery/">Recovery</a></li>
+<li><a href="preparacao-fisica/">Preparação Física</a></li>
+<li><a href="equipe/">Equipe</a></li>
+<li><a href="perguntas-frequentes/">FAQ</a></li>
+<li><a href="contato/">Contato</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a class="cta-button" href="https://wa.me/5511922928000?text=Ol%C3%A1%21+Quero+agendar+uma+avalia%C3%A7%C3%A3o+na+Blue+Wolf+%28Granja+Viana%29." target="_blank" rel="noopener noreferrer" data-track="whatsapp" data-track-label="Header Agendar">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.91 2.21.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.39-.44.53-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.13.65-.08.18-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.13.07.75-.17 1.43z"/></svg> Agendar Avaliação
+                </a>
+                <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menu de navegação">
+                    <svg class="icon-menu" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                    <svg class="icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <nav id="mobile-nav" class="mobile-nav" aria-label="Menu mobile" hidden>
+            <ul>
+                <li><a href="./" aria-current="page">Início</a></li>
+                <li><a href="fisioterapia/">Fisioterapia</a></li>
+<li><a href="quiropraxia/">Quiropraxia</a></li>
+<li><a href="recovery/">Recovery</a></li>
+<li><a href="preparacao-fisica/">Preparação Física</a></li>
+<li><a href="equipe/">Equipe</a></li>
+<li><a href="perguntas-frequentes/">FAQ</a></li>
+<li><a href="contato/">Contato</a></li>
+            </ul>
+            <div class="mobile-nav-actions">
+                <a class="cta-button" href="https://wa.me/5511922928000?text=Ol%C3%A1%21+Quero+agendar+uma+avalia%C3%A7%C3%A3o+na+Blue+Wolf+%28Granja+Viana%29." target="_blank" rel="noopener noreferrer" data-track="whatsapp" data-track-label="Menu Mobile WhatsApp">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.91 2.21.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.39-.44.53-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.13.65-.08.18-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.13.07.75-.17 1.43z"/></svg> Agendar pelo WhatsApp
+                </a>
+                <a class="secondary-button" href="tel:+5511922928000" data-track="telefone" data-track-label="Menu Mobile Telefone">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Ligar (11) 92292-8000
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="conteudo-principal">
         
-        <!-- Logo -->
-        <div class="logo-container">
-            <a href="#" class="logo" style="display: flex; align-items: center; gap: 0.8rem;">
-                <img src="assets/logo.png" alt="Blue Wolf Logo" style="height: 50px; width: auto;">
-                <div style="display: flex; flex-direction: column; line-height: 0.9; font-family: var(--font-headings); font-style: italic; font-weight: 900; text-align: left;">
-                    <span style="color: #FFFFFF; font-size: 1.5rem;">BLUE</span>
-                    <span style="color: var(--wolf-blue); font-size: 1.5rem;">WOLF</span>
+    <section class="hero" id="inicio">
+        <img src="assets/img/hero.webp" alt="Interior da clínica Blue Wolf Physiotherapy &amp; Recovery na Granja Viana em Cotia com macas de fisioterapia, botas de compressão e área de treino" width="1600" height="678" class="hero-bg" fetchpriority="high">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="container hero-content">
+            <span class="eyebrow">Granja Viana · Cotia e região</span>
+            <h1 class="hero-title">Fisioterapia, quiropraxia e recovery na <span class="text-glow">Granja Viana, Cotia</span></h1>
+            <p class="hero-subtitle">
+                Avaliação individual com profissionais habilitados para dor na coluna, reabilitação ortopédica e esportiva, quiropraxia, recovery pós-treino e preparação física diária das 8h às 12h.
+            </p>
+            <div class="cta-group cta-group-center">
+                <a class="cta-button cta-button-lg" href="https://wa.me/5511922928000?text=Ol%C3%A1%21+Gostaria+de+agendar+uma+avalia%C3%A7%C3%A3o+na+Blue+Wolf+%28Granja+Viana%29." target="_blank" rel="noopener noreferrer" data-track="whatsapp" data-track-label="Home Hero WhatsApp">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.91 2.21.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.39-.44.53-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.13.65-.08.18-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.13.07.75-.17 1.43z"/></svg> Agendar Avaliação pelo WhatsApp
+                </a>
+                <a class="secondary-button" href="contato/">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Ver endereço e horários
+                </a>
+            </div>
+            <div class="hero-nap-bar" aria-label="Resumo de localização e contato">
+                <span class="hero-nap-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> <strong>Estrada da Aldeia, 699, Granja Viana, Cotia/SP</strong></span>
+                <span class="hero-nap-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> Preparação física: todos os dias, 8h às 12h</span>
+                <span class="hero-nap-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <a href="tel:+5511922928000" data-track="telefone" data-track-label="Home Hero Telefone">(11) 92292-8000</a></span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="diferenciais">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Cuidado clínico e <span>tecnologia</span> no mesmo endereço</h2>
+                <p class="section-desc">Da avaliação de dores do dia a dia à recuperação pós-treino, cada sessão começa com escuta clínica e plano individual.</p>
+            </div>
+
+            <div class="features-grid">
+                <article class="glass-card fade-up">
+                    <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                    <h3 class="feature-title">Avaliação Individual</h3>
+                    <p class="feature-text">Antes de definir qualquer recurso, avaliamos seu histórico, movimento e rotina para escolher a conduta mais segura para o seu caso.</p>
+                </article>
+                <article class="glass-card fade-up">
+                    <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+                    <h3 class="feature-title">Fisioterapia e Quiropraxia</h3>
+                    <p class="feature-text">Atendimento voltado a dores lombares e cervicais, reabilitação ortopédica e esportiva, terapia manual e mobilidade articular.</p>
+                </article>
+                <article class="glass-card fade-up">
+                    <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+                    <h3 class="feature-title">Recovery Esportivo</h3>
+                    <p class="feature-text">Botas de compressão pneumática (AVABOOTS), imersão em água gelada (crioterapia) e eletroestimulação para apoiar a recuperação pós-treino.</p>
+                </article>
+                <article class="glass-card fade-up">
+                    <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+                    <h3 class="feature-title">Preparação Física Diária</h3>
+                    <p class="feature-text">Treino funcional, fortalecimento e prevenção de lesões na Granja Viana todos os dias, das 8h às 12h, integrados à reabilitação.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-alt" id="servicos">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Nossos <span>Serviços</span> em Cotia</h2>
+                <p class="section-desc">Conheça em detalhes cada especialidade da Blue Wolf e veja como funciona a avaliação inicial.</p>
+            </div>
+
+            <div class="services-grid">
+                <article class="service-card fade-up">
+                    <div class="service-img">
+                        <img src="assets/img/physio-manual.webp" alt="Fisioterapeuta realizando atendimento manual na coluna de paciente na Blue Wolf, Granja Viana, Cotia" width="1000" height="1095" loading="lazy" decoding="async">
+                    </div>
+                    <div class="service-content">
+                        <span class="service-tag">Ortopédica · Esportiva · Pós-operatório</span>
+                        <h3>Fisioterapia em Cotia</h3>
+                        <p>Avaliação individual com fisioterapeuta para dores musculoesqueléticas, coluna, lesões esportivas e reabilitação pós-operatória com foco no seu retorno seguro à rotina.</p>
+                        <a class="card-link" href="fisioterapia/">Saiba como funciona a fisioterapia <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+                    </div>
+                </article>
+
+                <article class="service-card fade-up">
+                    <div class="service-img">
+                        <img src="assets/img/atendimento-clinica.webp" alt="Profissional da Blue Wolf realizando atendimento de avaliação e terapia manual em maca na unidade da Granja Viana" width="1000" height="1096" loading="lazy" decoding="async">
+                    </div>
+                    <div class="service-content">
+                        <span class="service-tag">Coluna · Mobilidade · Dor nas costas e pescoço</span>
+                        <h3>Quiropraxia na Granja Viana</h3>
+                        <p>Avaliação articular e ajustes realizados por profissional habilitado para rigidez na coluna, dor lombar, desconforto cervical e melhora da mobilidade no dia a dia.</p>
+                        <a class="card-link" href="quiropraxia/">Saiba como funciona a quiropraxia <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+                    </div>
+                </article>
+
+                <article class="service-card fade-up">
+                    <div class="service-img">
+                        <img src="assets/img/avaboots.webp" alt="Sessão de recovery esportivo com botas de compressão pneumática AVABOOTS na clínica Blue Wolf em Cotia" width="1000" height="1113" loading="lazy" decoding="async">
+                    </div>
+                    <div class="service-content">
+                        <span class="service-tag">Compressão Pneumática · Crioterapia · EMS</span>
+                        <h3>Recovery Esportivo (Recuperação Pós-Treino)</h3>
+                        <p>Recursos físicos combinados — botas de compressão pneumática, banheira de gelo e eletroestimulação — utilizados para apoiar a recuperação muscular após treinos e provas.</p>
+                        <a class="card-link" href="recovery/">Ver protocolos de recovery esportivo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+                    </div>
+                </article>
+
+                <article class="service-card fade-up">
+                    <div class="service-img">
+                        <img src="assets/img/estrutura-treino.webp" alt="Ambiente interno da Blue Wolf na Granja Viana com área de preparação física e equipamentos de recovery" width="1000" height="1137" loading="lazy" decoding="async">
+                    </div>
+                    <div class="service-content">
+                        <span class="service-tag">Todos os dias · Das 8h às 12h</span>
+                        <h3>Preparação Física em Cotia</h3>
+                        <p>Fortalecimento muscular, treino funcional e prevenção de lesões com acompanhamento próximo para quem quer evoluir no esporte ou ganhar condicionamento com segurança.</p>
+                        <a class="card-link" href="preparacao-fisica/">Conhecer a preparação física <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section showcase" id="ambiente">
+        <img src="assets/img/ambiente-wolves.webp" alt="Sala de recovery esportivo e eletroestimulação da clínica Blue Wolf na Granja Viana, Cotia" width="1200" height="1367" class="showcase-bg" loading="lazy" decoding="async">
+        <div class="container showcase-content">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Estrutura real na <span>Granja Viana</span></h2>
+                <p class="section-desc">Um espaço planejado na Estrada da Aldeia, 699 para integrar avaliação fisioterapêutica, equipamentos de recovery e área de preparação física.</p>
+            </div>
+
+            <div class="gallery-grid fade-up">
+                <figure class="gallery-item">
+                    <img src="assets/img/ice-bath.webp" alt="Banheira de gelo com sistema de resfriamento para crioterapia na Blue Wolf em Cotia" width="1000" height="1127" loading="lazy" decoding="async">
+                    <figcaption>Crioterapia (banheira de gelo com controle de temperatura)</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="assets/img/electro.webp" alt="Atendimento com eletroestimulação muscular e faixa térmica na clínica Blue Wolf, Granja Viana" width="1000" height="1121" loading="lazy" decoding="async">
+                    <figcaption>Eletroestimulação muscular (EMS) com acompanhamento profissional</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="assets/img/ambiente-wolves.webp" alt="Pacientes em sessão de recuperação muscular na sala principal da Blue Wolf em Cotia" width="1200" height="1367" loading="lazy" decoding="async">
+                    <figcaption>Ambiente confortável para fisioterapia e recovery pós-treino</figcaption>
+                </figure>
+            </div>
+
+            <div class="pillars-grid fade-up">
+                <div class="pillar-card">
+                    <h3>Equipe Identificada</h3>
+                    <p>Profissionais com formação e registro em conselho. <a href="equipe/" class="text-accent">Conheça a equipe e CREFITO</a>.</p>
                 </div>
-            </a>
+                <div class="pillar-card">
+                    <h3>Sem Promessas Irreais</h3>
+                    <p>Cada organismo responde no seu ritmo. Trabalhamos com avaliação clínica transparente e metas realistas para a sua rotina.</p>
+                </div>
+                <div class="pillar-card">
+                    <h3>Fácil Acesso Regional</h3>
+                    <p>Localizada em Cotia, na Granja Viana, atendendo pacientes em um raio de 20 km com agendamento rápido pelo WhatsApp.</p>
+                </div>
+            </div>
         </div>
+    </section>
 
-        <!-- Status Badge -->
-        <div class="status-badge">
-            <span class="dot"></span>
-            Em Construção
+    <section class="section" id="regioes">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Atendimento em <span>Cotia e região</span></h2>
+                <p class="section-desc">Recebemos pacientes na Estrada da Aldeia, 699 (Granja Viana) vindos das principais cidades em um raio de até 20 km. Veja rotas e tempo médio de deslocamento:</p>
+            </div>
+            <div class="regions-grid fade-up">
+                <a class="region-card" href="regiao/cotia/">
+                <strong>Cotia</strong>
+                <span>Aprox. 5 a 15 min · Rodovia Raposo Tavares e Estrada da Aldeia</span>
+            </a>
+<a class="region-card" href="regiao/granja-viana/">
+                <strong>Granja Viana</strong>
+                <span>Aprox. 2 a 10 min · Estrada da Aldeia, Av. São Camilo e Raposo Tavares</span>
+            </a>
+<a class="region-card" href="regiao/vargem-grande-paulista/">
+                <strong>Vargem Grande Paulista</strong>
+                <span>Aprox. 15 a 25 min · Rodovia Raposo Tavares (sentido São Paulo)</span>
+            </a>
+<a class="region-card" href="regiao/embu-das-artes/">
+                <strong>Embu das Artes</strong>
+                <span>Aprox. 15 a 25 min · Rodoanel Mário Covas (SP-021) ou Estrada de Embu</span>
+            </a>
+<a class="region-card" href="regiao/itapevi/">
+                <strong>Itapevi</strong>
+                <span>Aprox. 20 a 30 min · Estrada da Roselândia / Raposo Tavares</span>
+            </a>
+<a class="region-card" href="regiao/carapicuiba/">
+                <strong>Carapicuíba</strong>
+                <span>Aprox. 15 a 25 min · Avenida Inocêncio Seráfico / Estrada da Aldeia</span>
+            </a>
+<a class="region-card" href="regiao/barueri/">
+                <strong>Barueri</strong>
+                <span>Aprox. 20 a 30 min · Rodoanel Mário Covas (SP-021) ou Estrada da Aldeinha</span>
+            </a>
+<a class="region-card" href="regiao/jandira/">
+                <strong>Jandira</strong>
+                <span>Aprox. 20 a 30 min · Via Parque / Estrada da Fazendinha / Raposo Tavares</span>
+            </a>
+<a class="region-card" href="regiao/santana-de-parnaiba/">
+                <strong>Santana de Parnaíba</strong>
+                <span>Aprox. 25 a 35 min · Estrada dos Romeiros / Alphaville / Rodoanel</span>
+            </a>
+            </div>
         </div>
+    </section>
 
-        <!-- Heading -->
-        <h1 class="title">
-            PREPARANDO O MELHOR PARA A SUA <br><span>PERFORMANCE</span>
-        </h1>
-
-        <!-- Subtitle -->
-        <p class="subtitle">
-            Estamos atualizando nossa plataforma para oferecer a você a melhor experiência em fisioterapia e recovery esportivo de elite.
-        </p>
-
-        <!-- CTA Button -->
-        <button class="btn-whatsapp" onclick="window.open('https://wa.me/5511922928000?text=Olá!+Gostaria+de+informações+sobre+os+serviços+da+Blue+Wolf.', '_blank')">
-            <i class="fab fa-whatsapp"></i>
-            Falar no WhatsApp
-        </button>
-
-        <!-- Social Links -->
-        <div class="social-links">
-            <a href="https://www.instagram.com/physio.bluewolf?igsh=ODZvaTQ0ZThrNGxm" target="_blank" class="social-icon" aria-label="Instagram">
-                <i class="fab fa-instagram"></i>
-            </a>
-            <a href="https://wa.me/5511922928000" target="_blank" class="social-icon" aria-label="WhatsApp">
-                <i class="fab fa-whatsapp"></i>
-            </a>
-            <a href="https://maps.google.com/?q=Riplay+Granja+Viana" target="_blank" class="social-icon" aria-label="Localização">
-                <i class="fas fa-map-marker-alt"></i>
-            </a>
+    <section class="section section-alt" id="faq">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Perguntas <span>Frequentes</span></h2>
+                <p class="section-desc">Respostas diretas sobre nossos serviços, localização e agendamento. <a href="perguntas-frequentes/" class="text-accent">Ver todas as perguntas</a>.</p>
+            </div>
+            <div class="faq-list">
+<details class="faq-item">
+                    <summary>Onde fica a clínica Blue Wolf em Cotia?</summary>
+                    <div class="faq-answer"><p>A Blue Wolf Physiotherapy &amp; Recovery fica na Estrada da Aldeia, 699, no bairro Granja Viana, em Cotia/SP, com fácil acesso pela Rodovia Raposo Tavares para moradores de Cotia e cidades vizinhas.</p></div>
+                </details>
+<details class="faq-item">
+                    <summary>Quais serviços a Blue Wolf oferece?</summary>
+                    <div class="faq-answer"><p>Oferecemos fisioterapia ortopédica e esportiva, quiropraxia, recovery esportivo (recuperação pós-treino com botas de compressão pneumática, banheira de gelo e eletroestimulação) e preparação física diária das 8h às 12h.</p></div>
+                </details>
+<details class="faq-item">
+                    <summary>Preciso ser atleta de alto rendimento para agendar atendimento?</summary>
+                    <div class="faq-answer"><p>Não. Atendemos tanto praticantes de esportes e corredores quanto pessoas que sentem dor lombar, dor no pescoço, rigidez postural, estão em reabilitação pós-operatória ou querem iniciar fortalecimento com orientação profissional.</p></div>
+                </details>
+<details class="faq-item">
+                    <summary>Como funciona a primeira avaliação?</summary>
+                    <div class="faq-answer"><p>Na primeira consulta, o profissional ouve sua queixa e rotina, realiza testes de movimento, força e mobilidade e define uma conduta individualizada. Caso identifique necessidade de acompanhamento com outro especialista, o paciente é orientado com transparência.</p></div>
+                </details>
+<details class="faq-item">
+                    <summary>Qual é o horário da preparação física e como agendar?</summary>
+                    <div class="faq-answer"><p>A preparação física acontece todos os dias, das 8h às 12h. Para fisioterapia, quiropraxia e recovery esportivo, os atendimentos são com hora marcada via WhatsApp (11) 92292-8000.</p></div>
+                </details>
+</div>
         </div>
+    </section>
 
+    <section class="section">
+        <div class="container">
+            <div class="cta-banner fade-up">
+                <h2>Pronto para agendar sua <span>avaliação individual</span>?</h2>
+                <p>Fale com nossa equipe pelo WhatsApp para tirar dúvidas sobre horários, valores da avaliação e o serviço mais indicado para o seu momento.</p>
+                <div class="cta-group cta-group-center">
+                    <a class="cta-button cta-button-lg" href="https://wa.me/5511922928000?text=Ol%C3%A1%21+Quero+agendar+uma+avalia%C3%A7%C3%A3o+na+Blue+Wolf+em+Cotia." target="_blank" rel="noopener noreferrer" data-track="whatsapp" data-track-label="Home CTA Final WhatsApp">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.91 2.21.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.39-.44.53-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.13.65-.08.18-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.13.07.75-.17 1.43z"/></svg> Falar no WhatsApp
+                    </a>
+                    <a class="secondary-button" href="contato/">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Como chegar na Estrada da Aldeia, 699
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    </main>
+
+    <div class="floating-actions" aria-label="Atalhos de contato">
+        <a href="tel:+5511922928000" class="sticky-phone" aria-label="Ligar para a Blue Wolf: (11) 92292-8000" data-track="telefone" data-track-label="Botão Flutuante Telefone">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </a>
+        <a href="https://wa.me/5511922928000?text=Ol%C3%A1%21+Quero+agendar+uma+avalia%C3%A7%C3%A3o+na+Blue+Wolf+%28Granja+Viana%29." class="sticky-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Agendar avaliação pelo WhatsApp da Blue Wolf" data-track="whatsapp" data-track-label="Botão Flutuante WhatsApp">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.91 2.21.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.39-.44.53-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.13.65-.08.18-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.13.07.75-.17 1.43z"/></svg>
+        </a>
     </div>
 
-    <!-- Footer -->
-    <div class="footer-text">
-        &copy; 2026 Blue Wolf Performance & Recovery. Todos os direitos reservados.
-    </div>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="./" class="logo" aria-label="Blue Wolf — Página inicial">
+                        <img src="assets/img/logo.webp" alt="Logo Blue Wolf Physiotherapy &amp; Recovery" width="206" height="240" loading="lazy" decoding="async">
+                        <span class="logo-wordmark">
+                            <span class="logo-wordmark-top">BLUE</span>
+                            <span class="logo-wordmark-bottom">WOLF</span>
+                        </span>
+                    </a>
+                    <p>Clínica de fisioterapia, quiropraxia, recovery esportivo e preparação física na Granja Viana, em Cotia (SP).</p>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/physio.bluewolf" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Blue Wolf (@physio.bluewolf)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+                        <a href="https://wa.me/5511922928000?text=Ol%C3%A1%21+Quero+agendar+uma+avalia%C3%A7%C3%A3o+na+Blue+Wolf+%28Granja+Viana%29." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp da Blue Wolf" data-track="whatsapp" data-track-label="Rodapé WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.91 2.21.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.39-.44.53-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.13.65-.08.18-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.13.07.75-.17 1.43z"/></svg></a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Estrada+da+Aldeia,+699,+Granja+Viana,+Cotia+-+SP" target="_blank" rel="noopener noreferrer" aria-label="Como chegar à Blue Wolf no Google Maps" data-track="como_chegar" data-track-label="Rodapé Google Maps"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></a>
+                    </div>
+                </div>
 
+                <div class="footer-col">
+                    <h3>Serviços</h3>
+                    <ul>
+                        <li><a href="fisioterapia/">Fisioterapia em Cotia</a></li>
+                        <li><a href="quiropraxia/">Quiropraxia na Granja Viana</a></li>
+                        <li><a href="recovery/">Recovery Esportivo</a></li>
+                        <li><a href="preparacao-fisica/">Preparação Física</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Institucional</h3>
+                    <ul>
+                        <li><a href="equipe/">Equipe e CREFITO</a></li>
+                        <li><a href="perguntas-frequentes/">Perguntas Frequentes</a></li>
+                        <li><a href="contato/">Como Chegar e Contato</a></li>
+                        <li><a href="regiao/cotia/">Regiões Atendidas</a></li>
+                        <li><a href="politica-de-privacidade/">Política de Privacidade</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Onde Estamos</h3>
+                    <address class="footer-nap">
+                        <span><strong>Blue Wolf Physiotherapy &amp; Recovery</strong></span>
+                        <span>Estrada da Aldeia, 699, Granja Viana, Cotia/SP</span>
+                        <span>Preparação física: Todos os dias, das 8h às 12h · Fisioterapia, quiropraxia e recovery: Atendimento com horário agendado (confirmar grade oficial via WhatsApp)</span>
+                        <span>Tel / WhatsApp: <a href="tel:+5511922928000" data-track="telefone" data-track-label="Rodapé Telefone">(11) 92292-8000</a></span>
+                        <span><a href="https://www.google.com/maps/search/?api=1&query=Estrada+da+Aldeia,+699,+Granja+Viana,+Cotia+-+SP" target="_blank" rel="noopener noreferrer" data-track="como_chegar" data-track-label="Rodapé Rota">Abrir rota no Google Maps</a></span>
+                    </address>
+                </div>
+            </div>
+
+            <div class="footer-disclaimer">
+                <p><strong>Aviso de saúde e dados legais:</strong> As informações deste site têm caráter educativo e informativo e não substituem a avaliação individual realizada por um profissional de saúde habilitado.</p>
+                <p>[Preencher Razão Social] · CNPJ: [Preencher CNPJ] · Responsável Técnico: [Preencher Nome do Responsável Técnico] ([Preencher CREFITO-3 do RT]) · Registro PJ: [Preencher Registro CREFITO-3 PJ]</p>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Blue Wolf Physiotherapy &amp; Recovery. Todos os direitos reservados.</p>
+                <div class="footer-legal-links">
+                    <a href="politica-de-privacidade/">Política de Privacidade (LGPD)</a>
+                    <a href="equipe/">Equipe e CREFITO</a>
+                    <a href="contato/">Contato</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
 </body>
 </html>

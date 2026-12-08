@@ -1,0 +1,26 @@
+User-agent: *
+Allow: /
+
+# Robos de busca e descoberta em IA liberados explicitamente
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://www.physiobluewolf.com.br/sitemap.xml

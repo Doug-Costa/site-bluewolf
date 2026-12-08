@@ -1,0 +1,13 @@
+# Arquivos internos e pacotes brutos (nao publicar no deploy)
+assets.zip
+*.docx
+*.pdf
+assets/*.png
+assets/*.jpeg
+assets/*.jpg
+
+# Python / SO
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

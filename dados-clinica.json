@@ -1,0 +1,110 @@
+{
+  "_instrucoes": "Edite os campos pendentes (CEP, horarios completos, CNPJ, CREFITO, equipe, GA4 e Search Console) e execute 'python scripts/gerar_site.py' para atualizar todas as paginas, JSON-LD, sitemap.xml e llms.txt automaticamente.",
+  "marca": {
+    "nome_curto": "Blue Wolf",
+    "nome_oficial": "Blue Wolf Physiotherapy & Recovery",
+    "dominio": "https://www.physiobluewolf.com.br",
+    "descricao_curta": "Clínica de fisioterapia, quiropraxia, recovery esportivo e preparação física na Granja Viana, em Cotia (SP)."
+  },
+  "contato": {
+    "telefone_display": "(11) 92292-8000",
+    "telefone_e164": "+5511922928000",
+    "telefone_schema": "+55 11 92292-8000",
+    "whatsapp_numero": "5511922928000",
+    "email": "contato@physiobluewolf.com.br",
+    "instagram_url": "https://www.instagram.com/physio.bluewolf",
+    "instagram_handle": "@physio.bluewolf",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Estrada+da+Aldeia,+699,+Granja+Viana,+Cotia+-+SP",
+    "maps_embed_url": "https://www.google.com/maps?q=Estrada+da+Aldeia,+699,+Granja+Viana,+Cotia+-+SP&output=embed"
+  },
+  "endereco": {
+    "logradouro": "Estrada da Aldeia, 699",
+    "bairro": "Granja Viana",
+    "cidade": "Cotia",
+    "estado": "SP",
+    "pais": "BR",
+    "cep": "Confirmar CEP",
+    "cep_schema": "",
+    "referencia": "Região da Granja Viana, com fácil acesso pela Rodovia Raposo Tavares",
+    "latitude": "",
+    "longitude": ""
+  },
+  "horarios": {
+    "resumo": "Preparação física todos os dias, das 8h às 12h. Fisioterapia, quiropraxia e recovery mediante agendamento.",
+    "lista": [
+      {
+        "dias": "Preparação física",
+        "horario": "Todos os dias, das 8h às 12h"
+      },
+      {
+        "dias": "Fisioterapia, quiropraxia e recovery",
+        "horario": "Atendimento com horário agendado (confirmar grade oficial via WhatsApp)"
+      }
+    ],
+    "schema_opening_hours": [
+      {
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "08:00",
+        "closes": "12:00"
+      }
+    ]
+  },
+  "legal": {
+    "razao_social": "[Preencher Razão Social]",
+    "cnpj": "[Preencher CNPJ]",
+    "responsavel_tecnico": "[Preencher Nome do Responsável Técnico]",
+    "crefito_rt": "[Preencher CREFITO-3 do RT]",
+    "crefito_pj": "[Preencher Registro CREFITO-3 PJ]",
+    "aviso_saude": "As informações deste site têm caráter educativo e informativo e não substituem a avaliação individual realizada por um profissional de saúde habilitado."
+  },
+  "integracoes": {
+    "ga4_measurement_id": "",
+    "google_site_verification": ""
+  },
+  "equipe": [
+    {
+      "nome": "[Preencher Nome do Fisioterapeuta 1]",
+      "cargo": "Fisioterapeuta — Responsável Técnico",
+      "crefito": "CREFITO-3: [Preencher número]",
+      "formacao": "Graduação em Fisioterapia e atuação clínica em fisioterapia ortopédica e esportiva.",
+      "especialidades": [
+        "Fisioterapia ortopédica e esportiva",
+        "Avaliação biomecânica e reabilitação funcional",
+        "Recovery esportivo"
+      ],
+      "bio": "Atendimento individualizado com foco em avaliação clínica detalhada, reabilitação gradual e retorno seguro às atividades cotidianas e esportivas."
+    },
+    {
+      "nome": "[Preencher Nome do Profissional 2]",
+      "cargo": "Fisioterapeuta / Quiropraxia",
+      "crefito": "CREFITO-3: [Preencher número — confirmar habilitação junto ao conselho]",
+      "formacao": "Formação em fisioterapia musculoesquelética e terapia manual da coluna.",
+      "especialidades": [
+        "Avaliação de dor lombar e cervical",
+        "Ajustes articulares e terapia manual",
+        "Orientações de mobilidade e postura"
+      ],
+      "bio": "Conduz avaliações individuais para identificar limitações articulares e definir condutas seguras alinhadas à rotina de cada paciente."
+    },
+    {
+      "nome": "[Preencher Nome do Profissional 3]",
+      "cargo": "Preparação Física",
+      "crefito": "Registro profissional: [Preencher CREF / CREFITO]",
+      "formacao": "Formação em treinamento físico, fortalecimento e prevenção de lesões.",
+      "especialidades": [
+        "Preparação física diária (8h às 12h)",
+        "Treino funcional e fortalecimento",
+        "Transição da reabilitação para o treino"
+      ],
+      "bio": "Acompanha o planejamento de força, condicionamento e controle motor para praticantes de esportes e pessoas que buscam uma rotina mais ativa."
+    }
+  ]
+}
