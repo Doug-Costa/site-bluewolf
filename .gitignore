@@ -1,5 +1,6 @@
 # Arquivos internos e pacotes brutos (nao publicar no deploy)
 assets.zip
+site-bluewolf-hostinger.zip
 *.docx
 *.pdf
 assets/*.png
