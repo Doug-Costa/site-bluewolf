@@ -752,7 +752,7 @@ def build_home(cfg: dict) -> str:
                 <article class="glass-card fade-up">
                     <div class="feature-icon">{SVGS["users"]}</div>
                     <h3 class="feature-title">Preparação Física</h3>
-                    <p class="feature-text">Treino funcional, fortalecimento e prevenção de lesões na Granja Viana integrados à reabilitação e ao seu objetivo físico.</p>
+                    <p class="feature-text">Treino funcional e personalizado para fortalecimento, prevenção de lesões, melhora de performance esportiva e retorno pós-lesão.</p>
                 </article>
             </div>
         </div>
