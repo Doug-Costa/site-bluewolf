@@ -27,7 +27,7 @@ IMAGE_DIMS = {
     "assets/img/ambiente-wolves.webp": (1200, 1367),
     "assets/img/atendimento-clinica.webp": (1000, 1096),
     "assets/img/estrutura-treino.webp": (1000, 1137),
-    "assets/img/logo.webp": (206, 240),
+    "assets/img/logo.webp": (440, 199),
 }
 
 SVGS = {
@@ -365,12 +365,8 @@ def render_layout(
 
     <header id="header" class="site-header">
         <div class="nav-container">
-            <a href="{rel_url(prefix, '/')}" class="logo" aria-label="Blue Wolf — Página inicial">
+            <a href="{rel_url(prefix, '/')}" class="logo" aria-label="Blue Wolf Physiotherapy &amp; Recovery — Página inicial">
                 {img_tag(prefix, 'assets/img/logo.webp', 'Logo Blue Wolf Physiotherapy & Recovery', eager=True)}
-                <span class="logo-wordmark">
-                    <span class="logo-wordmark-top">BLUE</span>
-                    <span class="logo-wordmark-bottom">WOLF</span>
-                </span>
             </a>
 
             <nav class="main-nav" aria-label="Navegação principal">
@@ -423,12 +419,8 @@ def render_layout(
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-brand">
-                    <a href="{rel_url(prefix, '/')}" class="logo" aria-label="Blue Wolf — Página inicial">
+                    <a href="{rel_url(prefix, '/')}" class="logo" aria-label="Blue Wolf Physiotherapy &amp; Recovery — Página inicial">
                         {img_tag(prefix, 'assets/img/logo.webp', 'Logo Blue Wolf Physiotherapy & Recovery')}
-                        <span class="logo-wordmark">
-                            <span class="logo-wordmark-top">BLUE</span>
-                            <span class="logo-wordmark-bottom">WOLF</span>
-                        </span>
                     </a>
                     <p>{esc(cfg["marca"]["descricao_curta"])}</p>
                     <div class="social-icons">

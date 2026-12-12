@@ -6,6 +6,7 @@ site-bluewolf-hostinger.zip
 assets/*.png
 assets/*.jpeg
 assets/*.jpg
+assets/logo/
 
 # Python / SO
 __pycache__/
