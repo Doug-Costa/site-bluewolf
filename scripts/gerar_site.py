@@ -1153,7 +1153,7 @@ def build_recovery(cfg: dict) -> str:
 
     <h2>Como é uma sessão de recovery esportivo na prática?</h2>
     <p>Ao chegar à clínica na Estrada da Aldeia, 699, conversamos rapidamente sobre o treino ou prova que você acabou de realizar, seu nível de cansaço e se existe alguma dor localizada — pois, em caso de dor aguda ou suspeita de lesão, indicamos uma avaliação completa de <a href="../fisioterapia/">fisioterapia</a> antes de realizar o recovery.</p>
-    <p>A sessão dura geralmente entre 45 e 60 minutos e pode combinar dois ou mais recursos (por exemplo, compressão pneumática + pistola massageadora, recursos térmicos ou imersão em água gelada). Você pode utilizar o serviço de forma avulsa após provas e treinos pesados ou encaixá-lo periodicamente na sua planilha semanal.</p>
+    <p>A sessão dura geralmente de 20 a 40 minutos e pode combinar dois ou mais recursos (por exemplo, compressão pneumática + pistola massageadora, recursos térmicos ou imersão em água gelada). Você pode utilizar o serviço de forma avulsa após provas e treinos pesados ou encaixá-lo periodicamente na sua planilha semanal.</p>
 
     <h2>O que trazer para a sessão de recovery?</h2>
     <p>Venha com roupas leves de treino (shorts e camiseta). Caso queira incluir a <strong>banheira de gelo (crioterapia)</strong> no seu atendimento, traga roupa de banho (sunga, biquíni ou shorts próprio para água) e uma muda seca. Nossa equipe orienta o tempo de imersão e a temperatura adequados ao seu nível de adaptação — sem exageros e com segurança.</p>
@@ -1176,7 +1176,7 @@ def build_recovery(cfg: dict) -> str:
         ),
         (
             "Quanto tempo dura uma sessão com botas de compressão, crioterapia e pistola massageadora?",
-            "Uma sessão completa de recovery costuma durar entre 45 e 60 minutos, variando conforme os recursos combinados no dia.",
+            "Uma sessão de recovery costuma durar de 20 a 40 minutos, variando conforme os recursos combinados no dia.",
         ),
         (
             "Posso agendar recovery no pós-prova de corrida ou fim de semana?",
@@ -1368,7 +1368,7 @@ def build_faq_page(cfg: dict) -> str:
         ),
         (
             "Quanto tempo dura uma sessão de fisioterapia ou recovery?",
-            "As sessões de fisioterapia e de recovery esportivo duram em média de 45 a 60 minutos. Na quiropraxia, a sessão dura em média de 40 a 50 minutos, sempre com avaliação individual prévia.",
+            "As sessões de fisioterapia duram em média de 50 a 60 minutos, as de quiropraxia de 40 a 50 minutos e as de recovery esportivo de 20 a 40 minutos, sempre com avaliação individual prévia.",
         ),
         (
             "Preciso de pedido médico para agendar avaliação na Blue Wolf?",
