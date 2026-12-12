@@ -742,7 +742,7 @@ def build_home(cfg: dict) -> str:
                 <article class="glass-card fade-up">
                     <div class="feature-icon">{SVGS["activity"]}</div>
                     <h3 class="feature-title">Fisioterapia e Quiropraxia</h3>
-                    <p class="feature-text">Atendimento voltado a dores lombares e cervicais, reabilitação ortopédica e esportiva, terapia manual e mobilidade articular.</p>
+                    <p class="feature-text">Atendimento em fisioterapia ortopédica e esportiva, quiropraxia, terapia manual e mobilidade articular.</p>
                 </article>
                 <article class="glass-card fade-up">
                     <div class="feature-icon">{SVGS["zap"]}</div>
