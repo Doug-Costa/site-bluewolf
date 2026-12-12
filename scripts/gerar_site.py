@@ -27,7 +27,7 @@ IMAGE_DIMS = {
     "assets/img/wolf-postural-recovery-botas-de-compressao.webp": (720, 1280),
     "assets/img/wolf-postural-recovery-sala-recuperacao-piscina-de-gelo.webp": (960, 1280),
     "assets/img/wolf-postural-recovery-piscina-de-gelo-e-plataformas.webp": (720, 1280),
-    "assets/img/wolf-postural-recovery-area-treino-visao-geral.webp": (960, 1280),
+    "assets/img/wolf-postural-recovery-preparacao-fisica-treino-funcional.webp": (576, 1024),
     "assets/img/wolf-postural-recovery-area-treino-rack-e-armarios.webp": (960, 1280),
     "assets/img/wolf-postural-recovery-area-treino-logo-lobo.webp": (900, 1600),
     "assets/img/logo.webp": (440, 199),
@@ -804,7 +804,7 @@ def build_home(cfg: dict) -> str:
 
                 <article class="service-card fade-up">
                     <div class="service-img">
-                        {img_tag(prefix, 'assets/img/wolf-postural-recovery-area-treino-visao-geral.webp', 'Área de preparação física integrada à clínica Blue Wolf na Granja Viana com rack, banco e estação de treino funcional')}
+                        {img_tag(prefix, 'assets/img/wolf-postural-recovery-preparacao-fisica-treino-funcional.webp', 'Treino funcional com Aqua Bag na área de preparação física da clínica Blue Wolf na Granja Viana, Cotia', css_class='img-focus-action')}
                     </div>
                     <div class="service-content">
                         <span class="service-tag">Força · Funcional · Prevenção de Lesões</span>
@@ -1252,9 +1252,9 @@ def build_preparacao_fisica(cfg: dict) -> str:
         h1="Preparação física na Granja Viana, Cotia: força e prevenção",
         eyebrow="Força, Funcional & Prevenção · Granja Viana",
         direct_answer="A preparação física da Blue Wolf acontece na Granja Viana em Cotia (Estrada da Aldeia, 699), com foco em fortalecimento, treino funcional, prevenção de lesões e transição segura após a fisioterapia.",
-        image_asset="assets/img/wolf-postural-recovery-area-treino-visao-geral.webp",
-        image_alt="Área de preparação física com rack de força e treinamento funcional integrada à clínica Blue Wolf na Granja Viana, Cotia",
-        image_caption="Espaço de preparação física e treinamento funcional da Blue Wolf na Granja Viana, em Cotia.",
+        image_asset="assets/img/wolf-postural-recovery-preparacao-fisica-treino-funcional.webp",
+        image_alt="Treino funcional com Aqua Bag na área de preparação física da clínica Blue Wolf na Granja Viana, Cotia",
+        image_caption="Sessão de treinamento funcional e fortalecimento na unidade Blue Wolf da Granja Viana, em Cotia.",
         prose_html=prose,
         faqs=faqs,
         service_name="Preparação Física",

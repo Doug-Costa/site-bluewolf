@@ -641,6 +641,10 @@ img {
     transition: transform 0.5s ease;
 }
 
+.img-focus-action {
+    object-position: center 34% !important;
+}
+
 .service-card:hover .service-img img {
     transform: scale(1.06);
 }
@@ -810,9 +814,9 @@ img {
 
 .feature-figure img {
     width: 100%;
-    max-height: 500px;
+    max-height: 540px;
     object-fit: cover;
-    object-position: center 50%;
+    object-position: center 38%;
 }
 
 .feature-figure figcaption {
