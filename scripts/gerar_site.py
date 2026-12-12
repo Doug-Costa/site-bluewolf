@@ -542,7 +542,7 @@ REGIONS = [
         "intro": "Para quem mora em Embu das Artes e procura clínica de fisioterapia, quiropraxia, recovery esportivo ou preparação física próxima, a Blue Wolf atende na Granja Viana, em Cotia (Estrada da Aldeia, 699).",
         "trajeto": "Saindo do centro histórico de Embu das Artes, Jardim Vista Alegre ou região da Régis Bittencourt, o acesso pode ser feito pelo Rodoanel Mário Covas até a saída da Rodovia Raposo Tavares, ou pelas vias internas em direção à Granja Viana.",
         "referencias": "A proximidade entre Embu das Artes e a Granja Viana torna viável manter uma rotina regular de sessões presenciais com avaliação individual e acompanhamento profissional.",
-        "servicos_destaque": "A procura de moradores de Embu das Artes concentra-se em fisioterapia para dores lombares e cervicais, quiropraxia para mobilidade da coluna e recuperação pós-treino com botas de compressão e crioterapia.",
+        "servicos_destaque": "A procura de moradores de Embu das Artes concentra-se em fisioterapia para dores lombares e cervicais, quiropraxia para mobilidade da coluna e recuperação pós-treino com botas de compressão, banheira de gelo e pistola massageadora.",
     },
     {
         "slug": "itapevi",
@@ -551,7 +551,7 @@ REGIONS = [
         "via": "Estrada da Roselândia / Raposo Tavares",
         "intro": "A Blue Wolf atende pacientes de Itapevi em sua unidade na Estrada da Aldeia, 699, na Granja Viana (Cotia/SP), oferecendo avaliação individual em fisioterapia, quiropraxia, recovery esportivo e preparação física.",
         "trajeto": "De Itapevi (Centro, Cohab, Jardim Vitápolis ou Amador Bueno), o deslocamento até a Granja Viana segue pela Estrada da Roselândia ou pela Rodovia Coronel PM Nelson Tranchesi até a Rodovia Raposo Tavares, entrando na Estrada da Aldeia.",
-        "referencias": "O trajeto intermunicipal é direto e permite acesso a equipamentos de eletroestimulação, botas de compressão pneumática e banheira de gelo em um só lugar, sem precisar ir até a zona oeste de São Paulo.",
+        "referencias": "O trajeto intermunicipal é direto e permite acesso a botas de compressão pneumática, banheira de gelo e pistola massageadora em um só lugar, sem precisar ir até a zona oeste de São Paulo.",
         "servicos_destaque": "Quem vem de Itapevi costuma buscar reabilitação de lesões ortopédicas e esportivas, avaliação de coluna e programas de fortalecimento na preparação física.",
     },
     {
@@ -572,7 +572,7 @@ REGIONS = [
         "intro": "Moradores e profissionais que trabalham em Barueri e Alphaville podem agendar fisioterapia, quiropraxia, recovery esportivo e preparação física na Blue Wolf, na Estrada da Aldeia, 699, Granja Viana (Cotia/SP).",
         "trajeto": "A partir de Barueri, Bethaville, Jardim Belval ou Alphaville, o acesso mais ágil acontece pelo Rodoanel Mário Covas no sentido Raposo Tavares ou pela ligação da região de Carapicuíba/Fazendinha até a Estrada da Aldeia.",
         "referencias": "É uma alternativa prática para quem busca atendimento individualizado e estrutura de recovery esportivo fora do trânsito intenso da Castello Branco nos horários de pico.",
-        "servicos_destaque": "Entre o público de Barueri e Alphaville, destacam-se a fisioterapia esportiva para corrida e ciclismo, a quiropraxia para sobrecargas de trabalho em escritório e as sessões de botas de compressão e crioterapia.",
+        "servicos_destaque": "Entre o público de Barueri e Alphaville, destacam-se a fisioterapia esportiva para corrida e ciclismo, a quiropraxia para sobrecargas de trabalho em escritório e sessões de recovery com botas de compressão, crioterapia e pistola massageadora.",
     },
     {
         "slug": "jandira",
@@ -582,7 +582,7 @@ REGIONS = [
         "intro": "Pacientes de Jandira têm acesso rápido à clínica Blue Wolf na Granja Viana, em Cotia (Estrada da Aldeia, 699), para sessões presenciais de fisioterapia, quiropraxia, recovery esportivo e preparação física.",
         "trajeto": "Saindo do centro de Jandira, Jardim Sagrado Coração ou Vila Santo Antônio, o caminho segue pela ligação com Barueri/Carapicuíba ou em direção à Rodovia Raposo Tavares até o acesso à Estrada da Aldeia.",
         "referencias": "A unidade reúne sala de fisioterapia, área de preparação física e equipamentos de recuperação pós-treino no mesmo endereço, reduzindo deslocamentos para quem precisa combinar reabilitação e fortalecimento.",
-        "servicos_destaque": "Os atendimentos mais frequentes para moradores de Jandira envolvem reabilitação ortopédica, cuidados para dor lombar e cervical e sessões de eletroestimulação e recovery.",
+        "servicos_destaque": "Os atendimentos mais frequentes para moradores de Jandira envolvem reabilitação ortopédica, cuidados para dor lombar e cervical e sessões de recovery com botas de compressão, crioterapia e pistola massageadora.",
     },
     {
         "slug": "santana-de-parnaiba",
@@ -592,7 +592,7 @@ REGIONS = [
         "intro": "Quem mora em Santana de Parnaíba (incluindo região de Alphaville e Tamboré) encontra na Blue Wolf, na Estrada da Aldeia, 699 (Granja Viana, Cotia), atendimento de fisioterapia, quiropraxia, recovery esportivo e preparação física.",
         "trajeto": "O percurso saindo de Santana de Parnaíba, Tamboré ou condomínios de Alphaville segue pela Avenida Marcos Penteado de Ulhôa Rodrigues e Rodoanel Mário Covas até a saída da Rodovia Raposo Tavares, acessando a Estrada da Aldeia.",
         "referencias": "Antes de sair, vale conferir o tempo estimado em tempo real no Google Maps; a clínica oferece horários agendados para que você seja atendido com pontualidade.",
-        "servicos_destaque": "Pacientes de Santana de Parnaíba costumam procurar protocolos combinados de fisioterapia esportiva, quiropraxia e recovery (botas de compressão e imersão em água gelada) após treinos intensos.",
+        "servicos_destaque": "Pacientes de Santana de Parnaíba costumam procurar protocolos combinados de fisioterapia esportiva, quiropraxia e recovery (botas de compressão, banheira de gelo e pistola massageadora) após treinos intensos.",
     },
     {
         "slug": "alphaville",
@@ -601,7 +601,7 @@ REGIONS = [
         "via": "Rodoanel Mário Covas (SP-021) / Estrada da Aldeia",
         "intro": "Moradores e profissionais de Alphaville e Tamboré encontram na Blue Wolf — localizada na Estrada da Aldeia, 699, Granja Viana (Cotia) — atendimento individual de fisioterapia, quiropraxia, recovery esportivo e preparação física.",
         "trajeto": "Saindo dos residenciais ou centros empresariais de Alphaville, o caminho mais ágil utiliza a Alameda Rio Negro e o Rodoanel Mário Covas sentido Sul até a saída da Rodovia Raposo Tavares (Granja Viana), seguindo direto pela Estrada da Aldeia.",
-        "referencias": "A estrutura reservada e com hora marcada agrada quem busca avaliação criteriosa, equipamentos completos de crioterapia e botas de compressão perto de Alphaville sem filas.",
+        "referencias": "A estrutura reservada e com hora marcada agrada quem busca avaliação criteriosa e equipamentos completos de recovery (crioterapia, botas de compressão e pistola massageadora) perto de Alphaville sem filas.",
         "servicos_destaque": "Entre pacientes de Alphaville, destacam-se a fisioterapia esportiva para corrida, tênis, beach tennis e golfe, a quiropraxia para dor lombar e cervical e os protocolos de recovery pós-prova.",
     },
     {
@@ -611,7 +611,7 @@ REGIONS = [
         "via": "Marginal Pinheiros e Rodovia Raposo Tavares",
         "intro": "A Blue Wolf recebe pacientes de diversas regiões de São Paulo em nossa clínica na Granja Viana (Estrada da Aldeia, 699, Cotia), oferecendo fisioterapia ortopédica e esportiva, quiropraxia, recovery pós-treino e preparação física.",
         "trajeto": "O acesso principal a partir da capital paulista ocorre pela Marginal Pinheiros em direção à Rodovia Raposo Tavares (sentido Cotia/Interior), saindo na região da Granja Viana até a Estrada da Aldeia.",
-        "referencias": "Muitos pacientes de São Paulo escolhem a Blue Wolf pela combinação de atendimento individualizado, sala dedicada de crioterapia e botas de compressão pneumática no mesmo espaço.",
+        "referencias": "Muitos pacientes de São Paulo escolhem a Blue Wolf pela combinação de atendimento individualizado, sala dedicada de crioterapia, botas de compressão pneumática e pistola massageadora no mesmo espaço.",
         "servicos_destaque": "Recebemos da capital corredores de parques como Ibirapuera e Villa-Lobos, praticantes de esportes de raquete e pessoas buscando reabilitação ortopédica e cuidados para a coluna.",
     },
     {
@@ -622,7 +622,7 @@ REGIONS = [
         "intro": "Para quem mora no Morumbi e região (Vila Sônia, Real Parque e Panamby), a Blue Wolf na Granja Viana (Estrada da Aldeia, 699) oferece fisioterapia individual, quiropraxia, recovery esportivo e preparação física com acesso direto pela Raposo Tavares.",
         "trajeto": "Saindo do Morumbi, o deslocamento segue pela Avenida Giovanni Gronchi ou Avenida Professor Francisco Morato conectando à Rodovia Raposo Tavares (sentido interior) até o acesso da Granja Viana e Estrada da Aldeia.",
         "referencias": "Por ser uma conexão direta pela zona oeste sem precisar cruzar a Marginal Tietê ou o centro expandido, o trajeto fora do horário de pico é rápido e previsível.",
-        "servicos_destaque": "Pacientes vindos do Morumbi procuram com frequência reabilitação esportiva, avaliação de dor lombar e cervical com quiropraxia e sessões completas de recovery com banheira de gelo e AVABOOTS.",
+        "servicos_destaque": "Pacientes vindos do Morumbi procuram com frequência reabilitação esportiva, avaliação de dor lombar e cervical com quiropraxia e sessões completas de recovery com banheira de gelo, AVABOOTS e pistola massageadora.",
     },
     {
         "slug": "pinheiros",
@@ -651,7 +651,7 @@ REGIONS = [
         "via": "Marginal Tietê / Castello Branco / Rodoanel Oeste",
         "intro": "Pacientes da Freguesia do Ó e da Zona Norte de São Paulo contam com a estrutura da Blue Wolf na Estrada da Aldeia, 699 (Granja Viana, Cotia) para fisioterapia, quiropraxia, recovery esportivo e preparação física.",
         "trajeto": "Saindo da Freguesia do Ó, o acesso mais fluido costuma ocorrer pela Marginal Tietê até a Rodovia Castello Branco ou Marginal Pinheiros, conectando ao Rodoanel Oeste ou à Rodovia Raposo Tavares até a Granja Viana.",
-        "referencias": "A clínica reúne em um só lugar fisioterapia ortopédica, terapia manual da coluna, crioterapia e botas de compressão, evitando deslocamentos para vários endereços diferentes.",
+        "referencias": "A clínica reúne em um só lugar fisioterapia ortopédica, terapia manual da coluna, crioterapia, botas de compressão e pistola massageadora, evitando deslocamentos para vários endereços diferentes.",
         "servicos_destaque": "Recebemos da região da Freguesia do Ó demandas por fisioterapia pós-operatória, tratamento conservador de dores nas costas com quiropraxia e recovery para praticantes de corrida e academia.",
     },
     {
@@ -659,7 +659,7 @@ REGIONS = [
         "nome": "Tatuapé",
         "tempo": "45 a 65 min",
         "via": "Marginal Tietê / Marginal Pinheiros / Raposo Tavares",
-        "intro": "Também atendemos pacientes vindos do Tatuapé e da Zona Leste de São Paulo que buscam nossa estrutura integrada de fisioterapia, quiropraxia, recovery esportivo (AVABOOTS e crioterapia) e preparação física na Granja Viana.",
+        "intro": "Também atendemos pacientes vindos do Tatuapé e da Zona Leste de São Paulo que buscam nossa estrutura integrada de fisioterapia, quiropraxia, recovery esportivo (AVABOOTS, crioterapia e pistola massageadora) e preparação física na Granja Viana.",
         "trajeto": "A partir do Tatuapé, Anália Franco ou Mooca, o trajeto segue pela Marginal Tietê conectando à Marginal Pinheiros (ou Rodovia Castello Branco e Rodoanel Oeste) até o acesso da Rodovia Raposo Tavares na Granja Viana.",
         "referencias": "Para quem se desloca de bairros mais distantes, organizamos sessões combinadas (por exemplo, avaliação/terapia manual + protocolo completo de recovery) mediante agendamento prévio pelo WhatsApp.",
         "servicos_destaque": "Pacientes vindos do Tatuapé costumam agendar sessões completas de recovery esportivo pós-competição, avaliação biomecânica em fisioterapia esportiva e ajustes de quiropraxia.",
@@ -676,7 +676,7 @@ def build_home(cfg: dict) -> str:
         ),
         (
             "Quais serviços a Blue Wolf oferece?",
-            "Oferecemos fisioterapia ortopédica e esportiva, quiropraxia, recovery esportivo (recuperação pós-treino com botas de compressão pneumática, banheira de gelo e eletroestimulação) e preparação física.",
+            "Oferecemos fisioterapia ortopédica e esportiva, quiropraxia, recovery esportivo (recuperação pós-treino com botas de compressão pneumática, banheira de gelo e pistola massageadora) e preparação física.",
         ),
         (
             "Preciso ser atleta de alto rendimento para agendar atendimento?",
@@ -747,7 +747,7 @@ def build_home(cfg: dict) -> str:
                 <article class="glass-card fade-up">
                     <div class="feature-icon">{SVGS["zap"]}</div>
                     <h3 class="feature-title">Recovery Esportivo</h3>
-                    <p class="feature-text">Botas de compressão pneumática (AVABOOTS), imersão em água gelada (crioterapia) e eletroestimulação para apoiar a recuperação pós-treino.</p>
+                    <p class="feature-text">Botas de compressão pneumática (AVABOOTS), imersão em água gelada (crioterapia) e pistola massageadora para apoiar a recuperação pós-treino.</p>
                 </article>
                 <article class="glass-card fade-up">
                     <div class="feature-icon">{SVGS["users"]}</div>
@@ -795,9 +795,9 @@ def build_home(cfg: dict) -> str:
                         {img_tag(prefix, 'assets/img/wolf-postural-recovery-botas-de-compressao.webp', 'Botas de compressão pneumática AVABOOTS na sala de recovery esportivo da Blue Wolf em Cotia')}
                     </div>
                     <div class="service-content">
-                        <span class="service-tag">Compressão Pneumática · Crioterapia · EMS</span>
+                        <span class="service-tag">Compressão Pneumática · Crioterapia · Pistola Massageadora</span>
                         <h3>Recovery Esportivo (Recuperação Pós-Treino)</h3>
-                        <p>Recursos físicos combinados — botas de compressão pneumática, banheira de gelo e eletroestimulação — utilizados para apoiar a recuperação muscular após treinos e provas.</p>
+                        <p>Recursos físicos combinados — botas de compressão pneumática, banheira de gelo e pistola massageadora — utilizados para apoiar a recuperação muscular após treinos e provas.</p>
                         <a class="card-link" href="{rel_url(prefix, '/recovery/')}">Ver protocolos de recovery esportivo {SVGS["arrow_right"]}</a>
                     </div>
                 </article>
@@ -1016,7 +1016,7 @@ def build_fisioterapia(cfg: dict) -> str:
     <ul>
         <li><strong>Terapia manual:</strong> mobilizações articulares e técnicas miofasciais para aliviar tensões e melhorar a amplitude de movimento.</li>
         <li><strong>Cinesioterapia e exercício terapêutico:</strong> exercícios direcionados de força, estabilidade e controle motor, essenciais para consolidar os ganhos entre uma sessão e outra.</li>
-        <li><strong>Recursos físicos complementares:</strong> quando indicado na avaliação, utilizamos eletroestimulação muscular (EMS), recursos térmicos e equipamentos de <a href="../recovery/">recovery esportivo</a> como apoio à reabilitação.</li>
+        <li><strong>Recursos físicos complementares:</strong> quando indicado na avaliação, utilizamos recursos térmicos, pistola massageadora e equipamentos de <a href="../recovery/">recovery esportivo</a> como apoio à reabilitação.</li>
         <li><strong>Orientação de rotina:</strong> ajustes práticos de carga de treino, ergonomia e exercícios domiciliares para sustentar a evolução no dia a dia.</li>
     </ul>
 
@@ -1147,13 +1147,13 @@ def build_recovery(cfg: dict) -> str:
     <ul>
         <li><strong>Botas de compressão pneumática (AVABOOTS):</strong> câmaras de ar que inflam e desinflam de forma sequencial nos membros inferiores, utilizadas para apoiar a circulação local e promover sensação de leveza e conforto após treinos longos ou provas.</li>
         <li><strong>Banheira de gelo (crioterapia por imersão em água fria):</strong> imersão controlada em água resfriada com monitoramento de temperatura, recurso tradicionalmente utilizado no esporte para manejo da fadiga percebida e desconforto pós-esforço.</li>
-        <li><strong>Eletroestimulação muscular (EMS):</strong> aplicação de correntes elétricas terapêuticas de baixa ou média frequência sob supervisão, utilizada tanto para relaxamento muscular quanto como recurso auxiliar em programas de ativação e reabilitação.</li>
+        <li><strong>Pistola massageadora (terapia percussiva):</strong> aplicação direcionada de percussão muscular para aliviar pontos de tensão, reduzir rigidez localizada e apoiar o relaxamento após treinos intensos.</li>
         <li><strong>Liberação miofascial e recursos térmicos:</strong> técnicas manuais e acessórios de suporte combinados conforme a região mais exigida no seu treino.</li>
     </ul>
 
     <h2>Como é uma sessão de recovery esportivo na prática?</h2>
     <p>Ao chegar à clínica na Estrada da Aldeia, 699, conversamos rapidamente sobre o treino ou prova que você acabou de realizar, seu nível de cansaço e se existe alguma dor localizada — pois, em caso de dor aguda ou suspeita de lesão, indicamos uma avaliação completa de <a href="../fisioterapia/">fisioterapia</a> antes de realizar o recovery.</p>
-    <p>A sessão dura geralmente entre 45 e 60 minutos e pode combinar dois ou mais recursos (por exemplo, compressão pneumática + liberação manual ou imersão em água gelada). Você pode utilizar o serviço de forma avulsa após provas e treinos pesados ou encaixá-lo periodicamente na sua planilha semanal.</p>
+    <p>A sessão dura geralmente entre 45 e 60 minutos e pode combinar dois ou mais recursos (por exemplo, compressão pneumática + pistola massageadora, liberação manual ou imersão em água gelada). Você pode utilizar o serviço de forma avulsa após provas e treinos pesados ou encaixá-lo periodicamente na sua planilha semanal.</p>
 
     <h2>O que trazer para a sessão de recovery?</h2>
     <p>Venha com roupas leves de treino (shorts e camiseta). Caso queira incluir a <strong>banheira de gelo (crioterapia)</strong> no seu atendimento, traga roupa de banho (sunga, biquíni ou shorts próprio para água) e uma muda seca. Nossa equipe orienta o tempo de imersão e a temperatura adequados ao seu nível de adaptação — sem exageros e com segurança.</p>
@@ -1175,7 +1175,7 @@ def build_recovery(cfg: dict) -> str:
             "Não. O recovery esportivo apoia a recuperação após o esforço físico. Se você sente dor persistente, fisgada ou suspeita de lesão, o caminho correto é agendar uma avaliação de fisioterapia para investigar a causa.",
         ),
         (
-            "Quanto tempo dura uma sessão com botas de compressão e crioterapia?",
+            "Quanto tempo dura uma sessão com botas de compressão, crioterapia e pistola massageadora?",
             "Uma sessão completa de recovery costuma durar entre 45 e 60 minutos, variando conforme os recursos combinados no dia.",
         ),
         (
@@ -1187,10 +1187,10 @@ def build_recovery(cfg: dict) -> str:
         cfg,
         path="/recovery/",
         title="Recovery Esportivo em Cotia | Blue Wolf",
-        description="Recovery esportivo (recuperação pós-treino) em Cotia, Granja Viana: botas de compressão AVABOOTS, banheira de gelo e eletroestimulação. Agende no WhatsApp.",
+        description="Recovery esportivo em Cotia, Granja Viana: botas de compressão AVABOOTS, banheira de gelo e pistola massageadora. Agende pelo WhatsApp.",
         h1="Recovery esportivo em Cotia: compressão, crioterapia e mais",
         eyebrow="Recuperação Pós-Treino · Granja Viana",
-        direct_answer="O recovery esportivo (recuperação pós-treino) na Blue Wolf combina botas de compressão pneumática, banheira de gelo (crioterapia) e eletroestimulação muscular para apoiar a recuperação física de atletas e praticantes de esportes na Granja Viana, em Cotia (SP).",
+        direct_answer="O recovery esportivo (recuperação pós-treino) na Blue Wolf combina botas de compressão pneumática, banheira de gelo (crioterapia) e pistola massageadora para apoiar a recuperação física de atletas e praticantes de esportes na Granja Viana, em Cotia (SP).",
         image_asset="assets/img/wolf-postural-recovery-botas-de-compressao.webp",
         image_alt="Botas de compressão pneumática AVABOOTS na sala de recovery esportivo da Blue Wolf, Granja Viana, Cotia",
         image_caption="Botas de compressão pneumática (AVABOOTS) na sala de recovery esportivo da Blue Wolf.",
@@ -1380,7 +1380,7 @@ def build_faq_page(cfg: dict) -> str:
         ),
         (
             "O que está incluído no recovery esportivo?",
-            "O recovery esportivo (recuperação pós-treino) pode combinar botas de compressão pneumática (AVABOOTS), imersão em banheira de gelo (crioterapia), eletroestimulação muscular e liberação manual, definidos conforme sua necessidade no dia.",
+            "O recovery esportivo (recuperação pós-treino) pode combinar botas de compressão pneumática (AVABOOTS), imersão em banheira de gelo (crioterapia), pistola massageadora e liberação manual, definidos conforme sua necessidade no dia.",
         ),
         (
             "A quiropraxia é indicada para qualquer dor nas costas?",
@@ -1528,7 +1528,7 @@ def build_region_page(cfg: dict, r: dict) -> str:
     <ul>
         <li><a href="{rel_url(prefix, '/fisioterapia/')}"><strong>Fisioterapia ortopédica e esportiva:</strong></a> avaliação individual para dor lombar, cervical, joelho, ombro, pós-operatório e retorno ao esporte.</li>
         <li><a href="{rel_url(prefix, '/quiropraxia/')}"><strong>Quiropraxia:</strong></a> avaliação biomecânica da coluna e ajustes articulares com profissional habilitado.</li>
-        <li><a href="{rel_url(prefix, '/recovery/')}"><strong>Recovery esportivo (recuperação pós-treino):</strong></a> botas de compressão pneumática (AVABOOTS), banheira de gelo (crioterapia) e eletroestimulação.</li>
+        <li><a href="{rel_url(prefix, '/recovery/')}"><strong>Recovery esportivo (recuperação pós-treino):</strong></a> botas de compressão pneumática (AVABOOTS), banheira de gelo (crioterapia) e pistola massageadora.</li>
         <li><a href="{rel_url(prefix, '/preparacao-fisica/')}"><strong>Preparação física:</strong></a> fortalecimento, treino funcional e prevenção de lesões.</li>
     </ul>
 
@@ -1676,7 +1676,7 @@ def build_404(cfg: dict) -> str:
             <div class="regions-grid">
                 <a class="region-card" href="/fisioterapia/"><strong>Fisioterapia em Cotia</strong><span>Avaliação e reabilitação individual</span></a>
                 <a class="region-card" href="/quiropraxia/"><strong>Quiropraxia</strong><span>Avaliação e ajustes na Granja Viana</span></a>
-                <a class="region-card" href="/recovery/"><strong>Recovery Esportivo</strong><span>Compressão, gelo e eletroestimulação</span></a>
+                <a class="region-card" href="/recovery/"><strong>Recovery Esportivo</strong><span>Compressão, gelo e pistola massageadora</span></a>
                 <a class="region-card" href="/preparacao-fisica/"><strong>Preparação Física</strong><span>Fortalecimento, funcional e prevenção</span></a>
                 <a class="region-card" href="/equipe/"><strong>Equipe e CREFITO</strong><span>Conheça nossos profissionais</span></a>
                 <a class="region-card" href="/contato/"><strong>Contato e Como Chegar</strong><span>Estrada da Aldeia, 699</span></a>
@@ -1797,7 +1797,7 @@ Sitemap: {dom}/sitemap.xml
 ## Serviços principais
 - [Fisioterapia em Cotia e Granja Viana]({dom}/fisioterapia/): fisioterapia ortopédica, esportiva, dor lombar e reabilitação pós-operatória com avaliação individual.
 - [Quiropraxia em Cotia (Granja Viana)]({dom}/quiropraxia/): avaliação clínica e ajustes articulares com profissional habilitado para dor nas costas e pescoço.
-- [Recovery Esportivo em Cotia]({dom}/recovery/): recuperação pós-treino com botas de compressão pneumática (AVABOOTS), banheira de gelo (crioterapia) e eletroestimulação.
+- [Recovery Esportivo em Cotia]({dom}/recovery/): recuperação pós-treino com botas de compressão pneumática (AVABOOTS), banheira de gelo (crioterapia) e pistola massageadora.
 - [Preparação Física em Cotia]({dom}/preparacao-fisica/): fortalecimento, treino funcional e prevenção de lesões com acompanhamento técnico.
 
 ## Confiança e contato
