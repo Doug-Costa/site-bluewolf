@@ -115,6 +115,13 @@ def base_clinic_schema(cfg: dict) -> dict:
         "areaServed": [
             {"@type": "City", "name": "Cotia"},
             {"@type": "Place", "name": "Granja Viana"},
+            {"@type": "Place", "name": "Alphaville"},
+            {"@type": "City", "name": "São Paulo"},
+            {"@type": "Place", "name": "Morumbi, São Paulo"},
+            {"@type": "Place", "name": "Pinheiros, São Paulo"},
+            {"@type": "Place", "name": "Centro, São Paulo"},
+            {"@type": "Place", "name": "Freguesia do Ó, São Paulo"},
+            {"@type": "Place", "name": "Tatuapé, São Paulo"},
             {"@type": "City", "name": "Vargem Grande Paulista"},
             {"@type": "City", "name": "Embu das Artes"},
             {"@type": "City", "name": "Itapevi"},
@@ -192,6 +199,13 @@ def service_schema(cfg: dict, name: str, path: str, desc: str, service_type: str
         "areaServed": [
             {"@type": "City", "name": "Cotia"},
             {"@type": "Place", "name": "Granja Viana"},
+            {"@type": "Place", "name": "Alphaville"},
+            {"@type": "City", "name": "São Paulo"},
+            {"@type": "Place", "name": "Morumbi, São Paulo"},
+            {"@type": "Place", "name": "Pinheiros, São Paulo"},
+            {"@type": "Place", "name": "Centro, São Paulo"},
+            {"@type": "Place", "name": "Freguesia do Ó, São Paulo"},
+            {"@type": "Place", "name": "Tatuapé, São Paulo"},
             {"@type": "City", "name": "Vargem Grande Paulista"},
             {"@type": "City", "name": "Embu das Artes"},
             {"@type": "City", "name": "Itapevi"},
@@ -580,6 +594,76 @@ REGIONS = [
         "referencias": "Antes de sair, vale conferir o tempo estimado em tempo real no Google Maps; a clínica oferece horários agendados para que você seja atendido com pontualidade.",
         "servicos_destaque": "Pacientes de Santana de Parnaíba costumam procurar protocolos combinados de fisioterapia esportiva, quiropraxia e recovery (botas de compressão e imersão em água gelada) após treinos intensos.",
     },
+    {
+        "slug": "alphaville",
+        "nome": "Alphaville",
+        "tempo": "18 a 30 min",
+        "via": "Rodoanel Mário Covas (SP-021) / Estrada da Aldeia",
+        "intro": "Moradores e profissionais de Alphaville e Tamboré encontram na Blue Wolf — localizada na Estrada da Aldeia, 699, Granja Viana (Cotia) — atendimento individual de fisioterapia, quiropraxia, recovery esportivo e preparação física.",
+        "trajeto": "Saindo dos residenciais ou centros empresariais de Alphaville, o caminho mais ágil utiliza a Alameda Rio Negro e o Rodoanel Mário Covas sentido Sul até a saída da Rodovia Raposo Tavares (Granja Viana), seguindo direto pela Estrada da Aldeia.",
+        "referencias": "A estrutura reservada e com hora marcada agrada quem busca avaliação criteriosa, equipamentos completos de crioterapia e botas de compressão perto de Alphaville sem filas.",
+        "servicos_destaque": "Entre pacientes de Alphaville, destacam-se a fisioterapia esportiva para corrida, tênis, beach tennis e golfe, a quiropraxia para dor lombar e cervical e os protocolos de recovery pós-prova.",
+    },
+    {
+        "slug": "sao-paulo",
+        "nome": "São Paulo",
+        "tempo": "25 a 45 min",
+        "via": "Marginal Pinheiros e Rodovia Raposo Tavares",
+        "intro": "A Blue Wolf recebe pacientes de diversas regiões de São Paulo em nossa clínica na Granja Viana (Estrada da Aldeia, 699, Cotia), oferecendo fisioterapia ortopédica e esportiva, quiropraxia, recovery pós-treino e preparação física.",
+        "trajeto": "O acesso principal a partir da capital paulista ocorre pela Marginal Pinheiros em direção à Rodovia Raposo Tavares (sentido Cotia/Interior), saindo na região da Granja Viana até a Estrada da Aldeia.",
+        "referencias": "Muitos pacientes de São Paulo escolhem a Blue Wolf pela combinação de atendimento individualizado, sala dedicada de crioterapia e botas de compressão pneumática no mesmo espaço.",
+        "servicos_destaque": "Recebemos da capital corredores de parques como Ibirapuera e Villa-Lobos, praticantes de esportes de raquete e pessoas buscando reabilitação ortopédica e cuidados para a coluna.",
+    },
+    {
+        "slug": "morumbi",
+        "nome": "Morumbi",
+        "tempo": "20 a 35 min",
+        "via": "Av. Francisco Morato / Av. Eliseu de Almeida / Raposo Tavares",
+        "intro": "Para quem mora no Morumbi e região (Vila Sônia, Real Parque e Panamby), a Blue Wolf na Granja Viana (Estrada da Aldeia, 699) oferece fisioterapia individual, quiropraxia, recovery esportivo e preparação física com acesso direto pela Raposo Tavares.",
+        "trajeto": "Saindo do Morumbi, o deslocamento segue pela Avenida Giovanni Gronchi ou Avenida Professor Francisco Morato conectando à Rodovia Raposo Tavares (sentido interior) até o acesso da Granja Viana e Estrada da Aldeia.",
+        "referencias": "Por ser uma conexão direta pela zona oeste sem precisar cruzar a Marginal Tietê ou o centro expandido, o trajeto fora do horário de pico é rápido e previsível.",
+        "servicos_destaque": "Pacientes vindos do Morumbi procuram com frequência reabilitação esportiva, avaliação de dor lombar e cervical com quiropraxia e sessões completas de recovery com banheira de gelo e AVABOOTS.",
+    },
+    {
+        "slug": "pinheiros",
+        "nome": "Pinheiros",
+        "tempo": "25 a 40 min",
+        "via": "Marginal Pinheiros / Av. Vital Brasil / Raposo Tavares",
+        "intro": "Moradores e quem trabalha em Pinheiros, Alto de Pinheiros e Butantã têm acesso direto à Blue Wolf pela Rodovia Raposo Tavares, encontrando fisioterapia, quiropraxia, recovery esportivo e preparação física na Estrada da Aldeia, 699.",
+        "trajeto": "A partir de Pinheiros ou da região da Faria Lima e Parque Villa-Lobos, basta seguir pela Ponte Eusébio Matoso ou Avenida Vital Brasil até a Rodovia Raposo Tavares sentido Cotia, acessando a Granja Viana e a Estrada da Aldeia.",
+        "referencias": "Uma opção prática para quem treina na zona oeste de São Paulo e quer combinar avaliação fisioterapêutica com estrutura completa de recuperação muscular em um ambiente tranquilo.",
+        "servicos_destaque": "O público de Pinheiros busca especialmente recovery pós-treino após corridas e ciclismo, quiropraxia para sobrecarga de escritório e fisioterapia para joelho, ombro e coluna.",
+    },
+    {
+        "slug": "centro-sp",
+        "nome": "Centro (SP)",
+        "tempo": "35 a 50 min",
+        "via": "Av. Rebouças / Marginal Pinheiros / Raposo Tavares",
+        "intro": "Quem mora ou trabalha na região Central de São Paulo (Higienópolis, Consolação, Bela Vista, Paulista e arredores) pode agendar fisioterapia, quiropraxia, recovery esportivo e preparação física na Blue Wolf, na Granja Viana.",
+        "trajeto": "O percurso mais habitual a partir do Centro de São Paulo segue pelo corredor Consolação/Rebouças até a Marginal Pinheiros e Rodovia Raposo Tavares (sentido Cotia), entrando na altura da Granja Viana rumo à Estrada da Aldeia.",
+        "referencias": "Atendemos com hora marcada para otimizar o tempo de deslocamento de quem vem da região central, inclusive com opções de agendamento aos fins de semana conforme disponibilidade.",
+        "servicos_destaque": "Entre pacientes da região central, há grande procura por manejo de dor cervical e lombar ligada a longas jornadas sentadas, reabilitação ortopédica e protocolos completos de recovery.",
+    },
+    {
+        "slug": "freguesia-do-o",
+        "nome": "Freguesia do Ó",
+        "tempo": "35 a 50 min",
+        "via": "Marginal Tietê / Castello Branco / Rodoanel Oeste",
+        "intro": "Pacientes da Freguesia do Ó e da Zona Norte de São Paulo contam com a estrutura da Blue Wolf na Estrada da Aldeia, 699 (Granja Viana, Cotia) para fisioterapia, quiropraxia, recovery esportivo e preparação física.",
+        "trajeto": "Saindo da Freguesia do Ó, o acesso mais fluido costuma ocorrer pela Marginal Tietê até a Rodovia Castello Branco ou Marginal Pinheiros, conectando ao Rodoanel Oeste ou à Rodovia Raposo Tavares até a Granja Viana.",
+        "referencias": "A clínica reúne em um só lugar fisioterapia ortopédica, terapia manual da coluna, crioterapia e botas de compressão, evitando deslocamentos para vários endereços diferentes.",
+        "servicos_destaque": "Recebemos da região da Freguesia do Ó demandas por fisioterapia pós-operatória, tratamento conservador de dores nas costas com quiropraxia e recovery para praticantes de corrida e academia.",
+    },
+    {
+        "slug": "tatuape",
+        "nome": "Tatuapé",
+        "tempo": "45 a 65 min",
+        "via": "Marginal Tietê / Marginal Pinheiros / Raposo Tavares",
+        "intro": "Também atendemos pacientes vindos do Tatuapé e da Zona Leste de São Paulo que buscam nossa estrutura integrada de fisioterapia, quiropraxia, recovery esportivo (AVABOOTS e crioterapia) e preparação física na Granja Viana.",
+        "trajeto": "A partir do Tatuapé, Anália Franco ou Mooca, o trajeto segue pela Marginal Tietê conectando à Marginal Pinheiros (ou Rodovia Castello Branco e Rodoanel Oeste) até o acesso da Rodovia Raposo Tavares na Granja Viana.",
+        "referencias": "Para quem se desloca de bairros mais distantes, organizamos sessões combinadas (por exemplo, avaliação/terapia manual + protocolo completo de recovery) mediante agendamento prévio pelo WhatsApp.",
+        "servicos_destaque": "Pacientes vindos do Tatuapé costumam agendar sessões completas de recovery esportivo pós-competição, avaliação biomecânica em fisioterapia esportiva e ajustes de quiropraxia.",
+    },
 ]
 
 
@@ -788,8 +872,8 @@ def build_home(cfg: dict) -> str:
     <section class="section" id="regioes">
         <div class="container">
             <div class="section-header fade-up">
-                <h2 class="section-title">Atendimento em <span>Cotia e região</span></h2>
-                <p class="section-desc">Recebemos pacientes na Estrada da Aldeia, 699 (Granja Viana) vindos de Cotia e cidades vizinhas. Veja rotas e tempo médio de deslocamento:</p>
+                <h2 class="section-title">Atendimento em <span>Cotia, São Paulo e região</span></h2>
+                <p class="section-desc">Recebemos pacientes na Estrada da Aldeia, 699 (Granja Viana) vindos de Cotia, Alphaville, São Paulo (Morumbi, Pinheiros, Centro, Freguesia do Ó, Tatuapé) e cidades vizinhas:</p>
             </div>
             <div class="regions-grid fade-up">
                 {region_cards}
@@ -1275,8 +1359,8 @@ def build_faq_page(cfg: dict) -> str:
             f"A clínica fica na {cfg['endereco']['logradouro']}, no bairro {cfg['endereco']['bairro']}, em {cfg['endereco']['cidade']}/SP, com acesso rápido pela Rodovia Raposo Tavares.",
         ),
         (
-            "Quais cidades da região vocês atendem?",
-            "Recebemos pacientes presencialmente na Granja Viana vindos de toda Cotia, Vargem Grande Paulista, Embu das Artes, Itapevi, Carapicuíba, Barueri (incluindo Alphaville), Jandira e Santana de Parnaíba.",
+            "Quais cidades e bairros vocês atendem?",
+            "Recebemos pacientes presencialmente na Granja Viana vindos de Cotia, Alphaville, Carapicuíba, Barueri, Embu das Artes, Vargem Grande Paulista, Itapevi, Jandira, Santana de Parnaíba e diversos bairros de São Paulo — como Morumbi, Pinheiros, Centro, Freguesia do Ó e Tatuapé.",
         ),
         (
             "Quando devo procurar um fisioterapeuta?",
@@ -1722,7 +1806,7 @@ Sitemap: {dom}/sitemap.xml
 - [Contato e Como Chegar]({dom}/contato/): endereço completo, mapa e link direto de WhatsApp.
 - [Política de Privacidade (LGPD)]({dom}/politica-de-privacidade/): tratamento de dados pessoais e de saúde.
 
-## Regiões atendidas (Cotia, Granja Viana e cidades vizinhas)
+## Regiões atendidas (Cotia, Granja Viana, Alphaville, São Paulo e cidades vizinhas)
 {region_lines}
 """
     write_text("llms.txt", llms_txt)
