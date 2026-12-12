@@ -30,14 +30,39 @@
     "longitude": ""
   },
   "horarios": {
-    "resumo": "Atendimento com horário agendado. Consulte disponibilidade pelo WhatsApp.",
+    "resumo": "Seg a Sex: 07h às 20h · Sábado: 08h às 14h",
     "lista": [
       {
-        "dias": "Atendimento presencial",
-        "horario": "Com horário agendado — consulte disponibilidade pelo WhatsApp"
+        "dias": "Segunda a Sexta",
+        "horario": "07h às 20h"
+      },
+      {
+        "dias": "Sábado",
+        "horario": "08h às 14h"
       }
     ],
-    "schema_opening_hours": []
+    "schema_opening_hours": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "07:00",
+        "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Saturday"
+        ],
+        "opens": "08:00",
+        "closes": "14:00"
+      }
+    ]
   },
   "legal": {
     "razao_social": "[Preencher Razão Social]",
@@ -53,40 +78,40 @@
   },
   "equipe": [
     {
-      "nome": "[Preencher Nome do Fisioterapeuta 1]",
-      "cargo": "Fisioterapeuta — Responsável Técnico",
-      "crefito": "CREFITO-3: [Preencher número]",
-      "formacao": "Graduação em Fisioterapia e atuação clínica em fisioterapia ortopédica e esportiva.",
+      "nome": "Kauan Felipe de Camargo Pinto",
+      "cargo": "Fisioterapeuta",
+      "crefito": "CREFITO: 448593-F",
+      "formacao": "Fisioterapeuta com atuação clínica em fisioterapia ortopédica e esportiva, avaliação individual e recovery.",
       "especialidades": [
         "Fisioterapia ortopédica e esportiva",
         "Avaliação biomecânica e reabilitação funcional",
-        "Recovery esportivo"
+        "Recovery esportivo e preparação física"
       ],
       "bio": "Atendimento individualizado com foco em avaliação clínica detalhada, reabilitação gradual e retorno seguro às atividades cotidianas e esportivas."
     },
     {
-      "nome": "[Preencher Nome do Profissional 2]",
-      "cargo": "Fisioterapeuta / Quiropraxia",
-      "crefito": "CREFITO-3: [Preencher número — confirmar habilitação junto ao conselho]",
-      "formacao": "Formação em fisioterapia musculoesquelética e terapia manual da coluna.",
+      "nome": "Matheus Bourotte Ferreira",
+      "cargo": "Fisioterapeuta",
+      "crefito": "CREFITO: 462351-F",
+      "formacao": "Fisioterapeuta com atuação em terapia manual, reabilitação musculoesquelética e acompanhamento esportivo.",
       "especialidades": [
-        "Avaliação de dor lombar e cervical",
-        "Ajustes articulares e terapia manual",
-        "Orientações de mobilidade e postura"
+        "Fisioterapia ortopédica e esportiva",
+        "Terapia manual e mobilidade articular",
+        "Prevenção de lesões e retorno ao esporte"
       ],
-      "bio": "Conduz avaliações individuais para identificar limitações articulares e definir condutas seguras alinhadas à rotina de cada paciente."
+      "bio": "Conduz avaliações individuais para identificar sobrecargas e limitações de movimento, definindo condutas seguras alinhadas à rotina de cada paciente."
     },
     {
-      "nome": "[Preencher Nome do Profissional 3]",
-      "cargo": "Preparação Física",
-      "crefito": "Registro profissional: [Preencher CREF / CREFITO]",
-      "formacao": "Formação em treinamento físico, fortalecimento e prevenção de lesões.",
+      "nome": "Rafael Jacintho Poltronieri",
+      "cargo": "Fisioterapeuta",
+      "crefito": "CREFITO: 348474-F",
+      "formacao": "Fisioterapeuta com atuação em fisioterapia esportiva, ortopedia, quiropraxia e performance física.",
       "especialidades": [
-        "Preparação física e condicionamento",
-        "Treino funcional e fortalecimento",
-        "Transição da reabilitação para o treino"
+        "Fisioterapia ortopédica e esportiva",
+        "Quiropraxia e cuidados com a coluna",
+        "Recovery esportivo e fortalecimento"
       ],
-      "bio": "Acompanha o planejamento de força, condicionamento e controle motor para praticantes de esportes e pessoas que buscam uma rotina mais ativa."
+      "bio": "Atua na integração entre reabilitação, ganho de mobilidade e evolução física contínua para pacientes e praticantes de esportes."
     }
   ]
 }

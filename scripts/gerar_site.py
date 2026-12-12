@@ -720,7 +720,7 @@ def build_home(cfg: dict) -> str:
             </div>
             <div class="hero-nap-bar" aria-label="Resumo de localização e contato">
                 <span class="hero-nap-item">{SVGS["map_pin"]} <strong>{esc(cfg["endereco"]["logradouro"])}, {esc(cfg["endereco"]["bairro"])}, {esc(cfg["endereco"]["cidade"])}/{esc(cfg["endereco"]["estado"])}</strong></span>
-                <span class="hero-nap-item">{SVGS["clock"]} Atendimento com horário agendado</span>
+                <span class="hero-nap-item">{SVGS["clock"]} {esc(cfg["horarios"]["resumo"])}</span>
                 <span class="hero-nap-item">{SVGS["phone"]} <a href="tel:{cfg["contato"]["telefone_e164"]}" data-track="telefone" data-track-label="Home Hero Telefone">{esc(cfg["contato"]["telefone_display"])}</a></span>
             </div>
         </div>
@@ -1275,6 +1275,9 @@ def build_equipe(cfg: dict) -> str:
         specs = "".join(f"<li>{esc(s)}</li>" for s in member["especialidades"])
         team_cards.append(
             f"""<article class="team-card">
+                <div class="team-avatar">
+                    {img_tag(prefix, 'assets/img/logo.webp', f'Blue Wolf — {member["nome"]}')}
+                </div>
                 <span class="team-badge">{esc(member["crefito"])}</span>
                 <h2>{esc(member["nome"])}</h2>
                 <p class="team-role">{esc(member["cargo"])}</p>
@@ -1291,6 +1294,7 @@ def build_equipe(cfg: dict) -> str:
                 "@type": "Person",
                 "name": member["nome"],
                 "jobTitle": member["cargo"],
+                "identifier": member["crefito"],
                 "description": member["formacao"],
                 "worksFor": {
                     "@type": "PhysicalTherapy",
@@ -1375,8 +1379,8 @@ def build_faq_page(cfg: dict) -> str:
             "Não. O fisioterapeuta é profissional habilitado para realizar avaliação de primeiro contato. Caso você tenha exames de imagem ou encaminhamento médico (como em pós-operatórios), traga-os na primeira consulta.",
         ),
         (
-            "Como funcionam os horários de atendimento na Blue Wolf?",
-            "Os atendimentos de fisioterapia, quiropraxia, recovery esportivo e preparação física na Granja Viana funcionam com agendamento prévio. Consulte os horários disponíveis pelo WhatsApp (11) 92292-8000.",
+            "Quais são os horários de funcionamento da Blue Wolf?",
+            "Atendemos de segunda a sexta-feira das 07h às 20h e aos sábados das 08h às 14h, mediante agendamento pelo WhatsApp (11) 92292-8000.",
         ),
         (
             "O que está incluído no recovery esportivo?",
