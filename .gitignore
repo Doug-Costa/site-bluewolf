@@ -1,12 +1,12 @@
 # Arquivos internos e pacotes brutos (nao publicar no deploy)
-assets.zip
-site-bluewolf-hostinger.zip
+*.zip
 *.docx
 *.pdf
 assets/*.png
 assets/*.jpeg
 assets/*.jpg
 assets/logo/
+assets/WhatsApp*/
 
 # Python / SO
 __pycache__/
