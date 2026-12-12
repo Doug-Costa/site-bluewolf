@@ -737,7 +737,7 @@ def build_home(cfg: dict) -> str:
                 <article class="glass-card fade-up">
                     <div class="feature-icon">{SVGS["shield"]}</div>
                     <h3 class="feature-title">Avaliação Individual</h3>
-                    <p class="feature-text">Antes de definir qualquer recurso, avaliamos seu histórico, movimento e rotina para escolher a conduta mais segura para o seu caso.</p>
+                    <p class="feature-text">Antes de definir qualquer conduta, avaliamos seu histórico, movimento e rotina para escolher o caminho mais seguro para o seu caso.</p>
                 </article>
                 <article class="glass-card fade-up">
                     <div class="feature-icon">{SVGS["activity"]}</div>
