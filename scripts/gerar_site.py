@@ -1001,7 +1001,7 @@ def build_fisioterapia(cfg: dict) -> str:
     <h2>Quando procurar um fisioterapeuta?</h2>
     <p>A fisioterapia é indicada sempre que existe dor persistente, limitação de movimento, sobrecarga repetitiva ou necessidade de recuperar função após uma lesão ou cirurgia. Na Blue Wolf, em Cotia, atendemos tanto moradores da Granja Viana com desconfortos do dia a dia quanto praticantes de esportes que precisam retornar ao treino com segurança.</p>
     <ul>
-        <li><strong>Dores na coluna:</strong> dor lombar, desconforto cervical, rigidez matinal e sobrecargas relacionadas a longas horas sentado ou trabalhando no computador.</li>
+        <li><strong>Dores gerais musculares e articulares:</strong> dor lombar, desconforto cervical, tensões musculares, rigidez matinal e sobrecargas em articulações ou relacionadas a longas horas sentado e trabalhando no computador.</li>
         <li><strong>Fisioterapia ortopédica e pós-operatória:</strong> recuperação funcional de joelho, ombro, quadril, tornozelo e coluna seguindo as orientações do médico cirurgião ou ortopedista.</li>
         <li><strong>Fisioterapia esportiva:</strong> atendimento de tendinopatias, estiramentos musculares, entorses, sobrecargas de corrida, beach tennis, tênis, musculação e lutas.</li>
         <li><strong>Prevenção e controle de movimento:</strong> avaliação biomecânica para identificar compensações musculares e reduzir o risco de novas sobrecargas.</li>
