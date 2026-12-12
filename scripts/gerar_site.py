@@ -19,14 +19,17 @@ CONFIG_PATH = ROOT / "dados-clinica.json"
 TODAY = date.today().isoformat()
 
 IMAGE_DIMS = {
-    "assets/img/hero.webp": (1600, 678),
-    "assets/img/avaboots.webp": (1000, 1113),
-    "assets/img/physio-manual.webp": (1000, 1095),
-    "assets/img/electro.webp": (1000, 1121),
-    "assets/img/ice-bath.webp": (1000, 1127),
-    "assets/img/ambiente-wolves.webp": (1200, 1367),
-    "assets/img/atendimento-clinica.webp": (1000, 1096),
-    "assets/img/estrutura-treino.webp": (1000, 1137),
+    "assets/img/wolf-postural-recovery-recepcao-e-macas-03.webp": (960, 1280),
+    "assets/img/wolf-postural-recovery-recepcao-e-macas-02.webp": (960, 1280),
+    "assets/img/wolf-postural-recovery-macas-de-recuperacao.webp": (960, 1280),
+    "assets/img/wolf-postural-recovery-macas-detalhe.webp": (904, 1600),
+    "assets/img/wolf-postural-recovery-macas-e-espelho-motivacional.webp": (900, 1600),
+    "assets/img/wolf-postural-recovery-botas-de-compressao.webp": (720, 1280),
+    "assets/img/wolf-postural-recovery-sala-recuperacao-piscina-de-gelo.webp": (960, 1280),
+    "assets/img/wolf-postural-recovery-piscina-de-gelo-e-plataformas.webp": (720, 1280),
+    "assets/img/wolf-postural-recovery-area-treino-visao-geral.webp": (960, 1280),
+    "assets/img/wolf-postural-recovery-area-treino-rack-e-armarios.webp": (960, 1280),
+    "assets/img/wolf-postural-recovery-area-treino-logo-lobo.webp": (900, 1600),
     "assets/img/logo.webp": (440, 199),
 }
 
@@ -614,7 +617,7 @@ def build_home(cfg: dict) -> str:
 
     body = f"""
     <section class="hero" id="inicio">
-        {img_tag(prefix, 'assets/img/hero.webp', 'Interior da clínica Blue Wolf Physiotherapy & Recovery na Granja Viana em Cotia com macas de fisioterapia, botas de compressão e área de treino', css_class='hero-bg', eager=True)}
+        {img_tag(prefix, 'assets/img/wolf-postural-recovery-recepcao-e-macas-03.webp', 'Recepção e sala principal de fisioterapia e recovery da clínica Blue Wolf na Granja Viana, Cotia', css_class='hero-bg', eager=True)}
         <div class="hero-glow" aria-hidden="true"></div>
         <div class="container hero-content">
             <span class="eyebrow">Granja Viana · Cotia e região</span>
@@ -680,7 +683,7 @@ def build_home(cfg: dict) -> str:
             <div class="services-grid">
                 <article class="service-card fade-up">
                     <div class="service-img">
-                        {img_tag(prefix, 'assets/img/physio-manual.webp', 'Fisioterapeuta realizando atendimento manual na coluna de paciente na Blue Wolf, Granja Viana, Cotia')}
+                        {img_tag(prefix, 'assets/img/wolf-postural-recovery-macas-de-recuperacao.webp', 'Estações individuais de atendimento e macas de fisioterapia da clínica Blue Wolf na Granja Viana, Cotia')}
                     </div>
                     <div class="service-content">
                         <span class="service-tag">Ortopédica · Esportiva · Pós-operatório</span>
@@ -692,7 +695,7 @@ def build_home(cfg: dict) -> str:
 
                 <article class="service-card fade-up">
                     <div class="service-img">
-                        {img_tag(prefix, 'assets/img/atendimento-clinica.webp', 'Profissional da Blue Wolf realizando atendimento de avaliação e terapia manual em maca na unidade da Granja Viana')}
+                        {img_tag(prefix, 'assets/img/wolf-postural-recovery-macas-detalhe.webp', 'Macas acolchoadas e estrutura de atendimento individual para avaliação de coluna e quiropraxia na Blue Wolf, Granja Viana')}
                     </div>
                     <div class="service-content">
                         <span class="service-tag">Coluna · Mobilidade · Dor nas costas e pescoço</span>
@@ -704,7 +707,7 @@ def build_home(cfg: dict) -> str:
 
                 <article class="service-card fade-up">
                     <div class="service-img">
-                        {img_tag(prefix, 'assets/img/avaboots.webp', 'Sessão de recovery esportivo com botas de compressão pneumática AVABOOTS na clínica Blue Wolf em Cotia')}
+                        {img_tag(prefix, 'assets/img/wolf-postural-recovery-botas-de-compressao.webp', 'Botas de compressão pneumática AVABOOTS na sala de recovery esportivo da Blue Wolf em Cotia')}
                     </div>
                     <div class="service-content">
                         <span class="service-tag">Compressão Pneumática · Crioterapia · EMS</span>
@@ -716,7 +719,7 @@ def build_home(cfg: dict) -> str:
 
                 <article class="service-card fade-up">
                     <div class="service-img">
-                        {img_tag(prefix, 'assets/img/estrutura-treino.webp', 'Ambiente interno da Blue Wolf na Granja Viana com área de preparação física e equipamentos de recovery')}
+                        {img_tag(prefix, 'assets/img/wolf-postural-recovery-area-treino-visao-geral.webp', 'Área de preparação física integrada à clínica Blue Wolf na Granja Viana com rack, banco e estação de treino funcional')}
                     </div>
                     <div class="service-content">
                         <span class="service-tag">Todos os dias · Das 8h às 12h</span>
@@ -730,25 +733,37 @@ def build_home(cfg: dict) -> str:
     </section>
 
     <section class="section showcase" id="ambiente">
-        {img_tag(prefix, 'assets/img/ambiente-wolves.webp', 'Sala de recovery esportivo e eletroestimulação da clínica Blue Wolf na Granja Viana, Cotia', css_class='showcase-bg')}
+        {img_tag(prefix, 'assets/img/wolf-postural-recovery-recepcao-e-macas-02.webp', 'Sala principal da clínica Blue Wolf na Granja Viana em Cotia com macas de atendimento e painel RUN WITH THE WOLVES', css_class='showcase-bg')}
         <div class="container showcase-content">
             <div class="section-header fade-up">
                 <h2 class="section-title">Estrutura real na <span>Granja Viana</span></h2>
-                <p class="section-desc">Um espaço planejado na Estrada da Aldeia, 699 para integrar avaliação fisioterapêutica, equipamentos de recovery e área de preparação física.</p>
+                <p class="section-desc">Conheça por dentro o espaço da Blue Wolf na Estrada da Aldeia, 699 — integrando fisioterapia, sala dedicada de recovery com crioterapia e área de preparação física.</p>
             </div>
 
             <div class="gallery-grid fade-up">
                 <figure class="gallery-item">
-                    {img_tag(prefix, 'assets/img/ice-bath.webp', 'Banheira de gelo com sistema de resfriamento para crioterapia na Blue Wolf em Cotia')}
-                    <figcaption>Crioterapia (banheira de gelo com controle de temperatura)</figcaption>
+                    {img_tag(prefix, 'assets/img/wolf-postural-recovery-sala-recuperacao-piscina-de-gelo.webp', 'Sala de recovery esportivo da Blue Wolf em Cotia com iluminação hexagonal, espreguiçadeiras e piscina de gelo para crioterapia')}
+                    <figcaption>Sala dedicada de recovery com iluminação hexagonal, espreguiçadeiras e crioterapia</figcaption>
                 </figure>
                 <figure class="gallery-item">
-                    {img_tag(prefix, 'assets/img/electro.webp', 'Atendimento com eletroestimulação muscular e faixa térmica na clínica Blue Wolf, Granja Viana')}
-                    <figcaption>Eletroestimulação muscular (EMS) com acompanhamento profissional</figcaption>
+                    {img_tag(prefix, 'assets/img/wolf-postural-recovery-piscina-de-gelo-e-plataformas.webp', 'Piscina de gelo para crioterapia com plataformas de acesso na clínica Blue Wolf, Granja Viana')}
+                    <figcaption>Banheira de gelo (crioterapia) com controle térmico e plataformas de acesso</figcaption>
                 </figure>
                 <figure class="gallery-item">
-                    {img_tag(prefix, 'assets/img/ambiente-wolves.webp', 'Pacientes em sessão de recuperação muscular na sala principal da Blue Wolf em Cotia')}
-                    <figcaption>Ambiente confortável para fisioterapia e recovery pós-treino</figcaption>
+                    {img_tag(prefix, 'assets/img/wolf-postural-recovery-botas-de-compressao.webp', 'Botas de compressão pneumática AVABOOTS preparadas para sessão de recovery na Blue Wolf em Cotia')}
+                    <figcaption>Botas de compressão pneumática (AVABOOTS) para recuperação pós-treino</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    {img_tag(prefix, 'assets/img/wolf-postural-recovery-area-treino-rack-e-armarios.webp', 'Área de preparação física da Blue Wolf na Granja Viana com rack de força, halteres, bolas funcionais e armários individuais')}
+                    <figcaption>Área de preparação física com rack, halteres, bolas e armários individuais</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    {img_tag(prefix, 'assets/img/wolf-postural-recovery-area-treino-logo-lobo.webp', 'Anilhas, barras e identidade visual do lobo azul na sala de treinamento da Blue Wolf em Cotia')}
+                    <figcaption>Equipamentos de fortalecimento e prevenção de lesões (todos os dias, 8h às 12h)</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    {img_tag(prefix, 'assets/img/wolf-postural-recovery-macas-e-espelho-motivacional.webp', 'Estações individuais de atendimento de fisioterapia e recovery com espelho iluminado na Blue Wolf, Granja Viana')}
+                    <figcaption>Estações individuais para fisioterapia ortopédica, esportiva e terapia manual</figcaption>
                 </figure>
             </div>
 
@@ -956,9 +971,9 @@ def build_fisioterapia(cfg: dict) -> str:
         h1="Fisioterapia em Cotia: avaliação individual com fisioterapeuta",
         eyebrow="Fisioterapia Ortopédica & Esportiva · Granja Viana",
         direct_answer="A fisioterapia na Blue Wolf oferece avaliação individual e reabilitação focada no movimento para dor lombar, lesões ortopédicas, pós-operatório e sobrecargas esportivas. A clínica fica na Estrada da Aldeia, 699, na Granja Viana, em Cotia (SP).",
-        image_asset="assets/img/physio-manual.webp",
-        image_alt="Fisioterapeuta realizando avaliação e terapia manual na coluna de paciente na clínica Blue Wolf, Granja Viana, Cotia",
-        image_caption="Atendimento individual de fisioterapia na unidade Blue Wolf da Granja Viana, em Cotia.",
+        image_asset="assets/img/wolf-postural-recovery-macas-de-recuperacao.webp",
+        image_alt="Estações individuais e macas de fisioterapia da clínica Blue Wolf na Granja Viana, Cotia",
+        image_caption="Sala de atendimento individual de fisioterapia na unidade Blue Wolf da Granja Viana, em Cotia.",
         prose_html=prose,
         faqs=faqs,
         service_name="Fisioterapia",
@@ -1026,9 +1041,9 @@ def build_quiropraxia(cfg: dict) -> str:
         h1="Quiropraxia em Cotia: avaliação e ajustes com profissional habilitado",
         eyebrow="Coluna & Mobilidade Articular · Granja Viana",
         direct_answer="A quiropraxia na Blue Wolf realiza avaliação individual e ajustes articulares conduzidos por profissional habilitado para dor nas costas, dor no pescoço e rigidez na coluna. O atendimento presencial acontece na Estrada da Aldeia, 699, Granja Viana, Cotia (SP).",
-        image_asset="assets/img/atendimento-clinica.webp",
-        image_alt="Profissional da Blue Wolf realizando atendimento de avaliação e terapia manual em maca na unidade da Granja Viana, Cotia",
-        image_caption="Avaliação individual de coluna e mobilidade articular na clínica Blue Wolf, em Cotia.",
+        image_asset="assets/img/wolf-postural-recovery-macas-detalhe.webp",
+        image_alt="Macas acolchoadas e ambiente de atendimento individual para quiropraxia e avaliação da coluna na Blue Wolf, Granja Viana, Cotia",
+        image_caption="Estações preparadas para avaliação individual de coluna e ajustes articulares na Blue Wolf, em Cotia.",
         prose_html=prose,
         faqs=faqs,
         service_name="Quiropraxia",
@@ -1091,9 +1106,9 @@ def build_recovery(cfg: dict) -> str:
         h1="Recovery esportivo em Cotia: compressão, crioterapia e mais",
         eyebrow="Recuperação Pós-Treino · Granja Viana",
         direct_answer="O recovery esportivo (recuperação pós-treino) na Blue Wolf combina botas de compressão pneumática, banheira de gelo (crioterapia) e eletroestimulação muscular para apoiar a recuperação física de atletas e praticantes de esportes na Granja Viana, em Cotia (SP).",
-        image_asset="assets/img/avaboots.webp",
-        image_alt="Atleta utilizando botas de compressão pneumática AVABOOTS em sessão de recovery esportivo na Blue Wolf, Granja Viana, Cotia",
-        image_caption="Sessão de compressão pneumática (AVABOOTS) na sala de recovery esportivo da Blue Wolf.",
+        image_asset="assets/img/wolf-postural-recovery-botas-de-compressao.webp",
+        image_alt="Botas de compressão pneumática AVABOOTS na sala de recovery esportivo da Blue Wolf, Granja Viana, Cotia",
+        image_caption="Botas de compressão pneumática (AVABOOTS) na sala de recovery esportivo da Blue Wolf.",
         prose_html=prose,
         faqs=faqs,
         service_name="Recovery Esportivo",
@@ -1152,9 +1167,9 @@ def build_preparacao_fisica(cfg: dict) -> str:
         h1="Preparação física na Granja Viana, todos os dias, das 8h às 12h",
         eyebrow="Força, Funcional & Prevenção · Granja Viana",
         direct_answer="A preparação física da Blue Wolf acontece todos os dias, das 8h às 12h, na Granja Viana em Cotia (Estrada da Aldeia, 699), com foco em fortalecimento, treino funcional, prevenção de lesões e transição segura após a fisioterapia.",
-        image_asset="assets/img/estrutura-treino.webp",
-        image_alt="Espaço de preparação física e treinamento funcional integrado à clínica Blue Wolf na Granja Viana, Cotia",
-        image_caption="Ambiente interno da Blue Wolf na Granja Viana com estrutura para preparação física e recovery.",
+        image_asset="assets/img/wolf-postural-recovery-area-treino-visao-geral.webp",
+        image_alt="Área de preparação física com rack de força e treinamento funcional integrada à clínica Blue Wolf na Granja Viana, Cotia",
+        image_caption="Espaço de preparação física da Blue Wolf na Granja Viana (todos os dias, das 8h às 12h).",
         prose_html=prose,
         faqs=faqs,
         service_name="Preparação Física",
