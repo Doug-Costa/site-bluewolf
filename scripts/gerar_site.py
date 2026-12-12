@@ -1148,12 +1148,12 @@ def build_recovery(cfg: dict) -> str:
         <li><strong>Botas de compressão pneumática (AVABOOTS):</strong> câmaras de ar que inflam e desinflam de forma sequencial nos membros inferiores, utilizadas para apoiar a circulação local e promover sensação de leveza e conforto após treinos longos ou provas.</li>
         <li><strong>Banheira de gelo (crioterapia por imersão em água fria):</strong> imersão controlada em água resfriada com monitoramento de temperatura, recurso tradicionalmente utilizado no esporte para manejo da fadiga percebida e desconforto pós-esforço.</li>
         <li><strong>Pistola massageadora (terapia percussiva):</strong> aplicação direcionada de percussão muscular para aliviar pontos de tensão, reduzir rigidez localizada e apoiar o relaxamento após treinos intensos.</li>
-        <li><strong>Liberação miofascial e recursos térmicos:</strong> técnicas manuais e acessórios de suporte combinados conforme a região mais exigida no seu treino.</li>
+        <li><strong>Recursos térmicos:</strong> aplicações de calor ou contraste térmico com acessórios dedicados, combinados conforme a região mais exigida no seu treino.</li>
     </ul>
 
     <h2>Como é uma sessão de recovery esportivo na prática?</h2>
     <p>Ao chegar à clínica na Estrada da Aldeia, 699, conversamos rapidamente sobre o treino ou prova que você acabou de realizar, seu nível de cansaço e se existe alguma dor localizada — pois, em caso de dor aguda ou suspeita de lesão, indicamos uma avaliação completa de <a href="../fisioterapia/">fisioterapia</a> antes de realizar o recovery.</p>
-    <p>A sessão dura geralmente entre 45 e 60 minutos e pode combinar dois ou mais recursos (por exemplo, compressão pneumática + pistola massageadora, liberação manual ou imersão em água gelada). Você pode utilizar o serviço de forma avulsa após provas e treinos pesados ou encaixá-lo periodicamente na sua planilha semanal.</p>
+    <p>A sessão dura geralmente entre 45 e 60 minutos e pode combinar dois ou mais recursos (por exemplo, compressão pneumática + pistola massageadora, recursos térmicos ou imersão em água gelada). Você pode utilizar o serviço de forma avulsa após provas e treinos pesados ou encaixá-lo periodicamente na sua planilha semanal.</p>
 
     <h2>O que trazer para a sessão de recovery?</h2>
     <p>Venha com roupas leves de treino (shorts e camiseta). Caso queira incluir a <strong>banheira de gelo (crioterapia)</strong> no seu atendimento, traga roupa de banho (sunga, biquíni ou shorts próprio para água) e uma muda seca. Nossa equipe orienta o tempo de imersão e a temperatura adequados ao seu nível de adaptação — sem exageros e com segurança.</p>
@@ -1380,7 +1380,7 @@ def build_faq_page(cfg: dict) -> str:
         ),
         (
             "O que está incluído no recovery esportivo?",
-            "O recovery esportivo (recuperação pós-treino) pode combinar botas de compressão pneumática (AVABOOTS), imersão em banheira de gelo (crioterapia), pistola massageadora e liberação manual, definidos conforme sua necessidade no dia.",
+            "O recovery esportivo (recuperação pós-treino) pode combinar botas de compressão pneumática (AVABOOTS), imersão em banheira de gelo (crioterapia), pistola massageadora e recursos térmicos, definidos conforme sua necessidade no dia.",
         ),
         (
             "A quiropraxia é indicada para qualquer dor nas costas?",
