@@ -30,32 +30,14 @@
     "longitude": ""
   },
   "horarios": {
-    "resumo": "Preparação física todos os dias, das 8h às 12h. Fisioterapia, quiropraxia e recovery mediante agendamento.",
+    "resumo": "Atendimento com horário agendado. Consulte disponibilidade pelo WhatsApp.",
     "lista": [
       {
-        "dias": "Preparação física",
-        "horario": "Todos os dias, das 8h às 12h"
-      },
-      {
-        "dias": "Fisioterapia, quiropraxia e recovery",
-        "horario": "Atendimento com horário agendado (confirmar grade oficial via WhatsApp)"
+        "dias": "Atendimento presencial",
+        "horario": "Com horário agendado — consulte disponibilidade pelo WhatsApp"
       }
     ],
-    "schema_opening_hours": [
-      {
-        "dayOfWeek": [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday",
-          "Saturday",
-          "Sunday"
-        ],
-        "opens": "08:00",
-        "closes": "12:00"
-      }
-    ]
+    "schema_opening_hours": []
   },
   "legal": {
     "razao_social": "[Preencher Razão Social]",
@@ -100,7 +82,7 @@
       "crefito": "Registro profissional: [Preencher CREF / CREFITO]",
       "formacao": "Formação em treinamento físico, fortalecimento e prevenção de lesões.",
       "especialidades": [
-        "Preparação física diária (8h às 12h)",
+        "Preparação física e condicionamento",
         "Treino funcional e fortalecimento",
         "Transição da reabilitação para o treino"
       ],

@@ -112,7 +112,6 @@ def base_clinic_schema(cfg: dict) -> dict:
         "image": f"{dom}/assets/img/og-image.jpg",
         "logo": f"{dom}/assets/img/logo.webp",
         "address": addr,
-        "openingHoursSpecification": cfg["horarios"]["schema_opening_hours"],
         "areaServed": [
             {"@type": "City", "name": "Cotia"},
             {"@type": "Place", "name": "Granja Viana"},
@@ -130,6 +129,8 @@ def base_clinic_schema(cfg: dict) -> dict:
             cfg["contato"]["maps_url"],
         ],
     }
+    if cfg["horarios"].get("schema_opening_hours"):
+        node["openingHoursSpecification"] = cfg["horarios"]["schema_opening_hours"]
     if e.get("latitude") and e.get("longitude"):
         node["geo"] = {
             "@type": "GeoCoordinates",
@@ -229,7 +230,7 @@ def render_sidebar(cfg: dict, prefix: str, wa_msg: str, current_path: str) -> st
         ("Fisioterapia em Cotia", "/fisioterapia/"),
         ("Quiropraxia na Granja Viana", "/quiropraxia/"),
         ("Recovery Esportivo", "/recovery/"),
-        ("Preparação Física (8h às 12h)", "/preparacao-fisica/"),
+        ("Preparação Física", "/preparacao-fisica/"),
         ("Equipe e CREFITO", "/equipe/"),
         ("Perguntas Frequentes", "/perguntas-frequentes/"),
         ("Como Chegar e Contato", "/contato/"),
@@ -497,7 +498,7 @@ REGIONS = [
         "intro": "A Blue Wolf está localizada em Cotia, na Estrada da Aldeia, 699, na Granja Viana, atendendo moradores de toda a cidade que buscam fisioterapia, quiropraxia, recovery esportivo e preparação física com avaliação individual.",
         "trajeto": "Para quem vem do centro de Cotia ou de bairros como Jardim Nomura, Parque São George, Jardim da Glória e Paisagem Renoir, o acesso é direto pela Rodovia Raposo Tavares até a altura da Granja Viana, seguindo pela Estrada da Aldeia.",
         "referencias": "A clínica fica em uma região de fácil localização na Granja Viana, próxima ao comércio local e às principais vias de ligação do município, o que facilita encaixar a sessão antes do trabalho, no horário do almoço ou após o treino.",
-        "servicos_destaque": "Entre moradores de Cotia, a procura mais frequente envolve avaliação de dor lombar e cervical, reabilitação ortopédica, sessões de quiropraxia e a preparação física diária das 8h às 12h.",
+        "servicos_destaque": "Entre moradores de Cotia, a procura mais frequente envolve avaliação de dor lombar e cervical, reabilitação ortopédica, sessões de quiropraxia e preparação física orientada.",
     },
     {
         "slug": "granja-viana",
@@ -506,7 +507,7 @@ REGIONS = [
         "via": "Estrada da Aldeia, Av. São Camilo e Raposo Tavares",
         "intro": "A Blue Wolf fica dentro da própria Granja Viana, na Estrada da Aldeia, 699 (Cotia/SP), oferecendo fisioterapia, quiropraxia, recovery esportivo (recuperação pós-treino) e preparação física a poucos minutos dos condomínios do bairro.",
         "trajeto": "Quem mora nos condomínios da Granja Viana, Parque São Paulo, Jardim da Glória, Miolo da Granja ou próximo à Avenida São Camilo chega rapidamente pela própria Estrada da Aldeia ou pelas alças locais da Rodovia Raposo Tavares.",
-        "referencias": "O acesso local evita longos deslocamentos até a capital e permite manter constância semanal na fisioterapia, na preparação física das 8h às 12h ou nas sessões de recuperação muscular pós-corrida e academia.",
+        "referencias": "O acesso local evita longos deslocamentos até a capital e permite manter constância semanal na fisioterapia, na preparação física ou nas sessões de recuperação muscular pós-corrida e academia.",
         "servicos_destaque": "A unidade recebe diariamente corredores, praticantes de tênis, beach tennis, musculação e profissionais em home office que buscam alívio de sobrecargas posturais e prevenção de lesões.",
     },
     {
@@ -537,7 +538,7 @@ REGIONS = [
         "intro": "A Blue Wolf atende pacientes de Itapevi em sua unidade na Estrada da Aldeia, 699, na Granja Viana (Cotia/SP), oferecendo avaliação individual em fisioterapia, quiropraxia, recovery esportivo e preparação física.",
         "trajeto": "De Itapevi (Centro, Cohab, Jardim Vitápolis ou Amador Bueno), o deslocamento até a Granja Viana segue pela Estrada da Roselândia ou pela Rodovia Coronel PM Nelson Tranchesi até a Rodovia Raposo Tavares, entrando na Estrada da Aldeia.",
         "referencias": "O trajeto intermunicipal é direto e permite acesso a equipamentos de eletroestimulação, botas de compressão pneumática e banheira de gelo em um só lugar, sem precisar ir até a zona oeste de São Paulo.",
-        "servicos_destaque": "Quem vem de Itapevi costuma buscar reabilitação de lesões ortopédicas e esportivas, avaliação de coluna e programas de fortalecimento na preparação física matinal.",
+        "servicos_destaque": "Quem vem de Itapevi costuma buscar reabilitação de lesões ortopédicas e esportivas, avaliação de coluna e programas de fortalecimento na preparação física.",
     },
     {
         "slug": "carapicuiba",
@@ -546,7 +547,7 @@ REGIONS = [
         "via": "Avenida Inocêncio Seráfico / Estrada da Aldeia",
         "intro": "Quem reside em Carapicuíba encontra na Blue Wolf — localizada na Estrada da Aldeia, 699, Granja Viana (Cotia) — atendimento presencial em fisioterapia, quiropraxia, recovery esportivo e preparação física.",
         "trajeto": "A ligação entre Carapicuíba (Vila Dirce, Parque Jandaia, Aldeia de Carapicuíba e Fazendinha) e a Granja Viana é muito próxima, utilizando a Avenida Inocêncio Seráfico ou a Estrada da Fazendinha até a Estrada da Aldeia.",
-        "referencias": "Em especial para moradores da região da Fazendinha e da Aldeia de Carapicuíba, a clínica fica a poucos minutos de carro, facilitando atendimentos semanais e treinos matinais.",
+        "referencias": "Em especial para moradores da região da Fazendinha e da Aldeia de Carapicuíba, a clínica fica a poucos minutos de carro, facilitando atendimentos semanais e treinos regulares.",
         "servicos_destaque": "Os serviços mais procurados por pacientes de Carapicuíba incluem fisioterapia para dor nas costas e ombros, quiropraxia e protocolos de recuperação muscular após corrida e musculação.",
     },
     {
@@ -591,7 +592,7 @@ def build_home(cfg: dict) -> str:
         ),
         (
             "Quais serviços a Blue Wolf oferece?",
-            "Oferecemos fisioterapia ortopédica e esportiva, quiropraxia, recovery esportivo (recuperação pós-treino com botas de compressão pneumática, banheira de gelo e eletroestimulação) e preparação física diária das 8h às 12h.",
+            "Oferecemos fisioterapia ortopédica e esportiva, quiropraxia, recovery esportivo (recuperação pós-treino com botas de compressão pneumática, banheira de gelo e eletroestimulação) e preparação física.",
         ),
         (
             "Preciso ser atleta de alto rendimento para agendar atendimento?",
@@ -602,8 +603,8 @@ def build_home(cfg: dict) -> str:
             "Na primeira consulta, o profissional ouve sua queixa e rotina, realiza testes de movimento, força e mobilidade e define uma conduta individualizada. Caso identifique necessidade de acompanhamento com outro especialista, o paciente é orientado com transparência.",
         ),
         (
-            "Qual é o horário da preparação física e como agendar?",
-            "A preparação física acontece todos os dias, das 8h às 12h. Para fisioterapia, quiropraxia e recovery esportivo, os atendimentos são com hora marcada via WhatsApp (11) 92292-8000.",
+            "Como funciona o agendamento dos atendimentos?",
+            "Os atendimentos de fisioterapia, quiropraxia, recovery esportivo e preparação física funcionam com hora marcada pelo WhatsApp (11) 92292-8000.",
         ),
     ]
 
@@ -623,19 +624,19 @@ def build_home(cfg: dict) -> str:
             <span class="eyebrow">Granja Viana · Cotia e região</span>
             <h1 class="hero-title">Fisioterapia, quiropraxia e recovery na <span class="text-glow">Granja Viana, Cotia</span></h1>
             <p class="hero-subtitle">
-                Avaliação individual com profissionais habilitados para dor na coluna, reabilitação ortopédica e esportiva, quiropraxia, recovery pós-treino e preparação física diária das 8h às 12h.
+                Avaliação individual com profissionais habilitados para dor na coluna, reabilitação ortopédica e esportiva, quiropraxia, recovery pós-treino e preparação física.
             </p>
             <div class="cta-group cta-group-center">
                 <a class="cta-button cta-button-lg" href="{wa_link(cfg, 'Olá! Gostaria de agendar uma avaliação na Blue Wolf (Granja Viana).')}" target="_blank" rel="noopener noreferrer" data-track="whatsapp" data-track-label="Home Hero WhatsApp">
                     {SVGS["whatsapp"]} Agendar Avaliação pelo WhatsApp
                 </a>
                 <a class="secondary-button" href="{rel_url(prefix, '/contato/')}">
-                    {SVGS["map_pin"]} Ver endereço e horários
+                    {SVGS["map_pin"]} Ver endereço e como chegar
                 </a>
             </div>
             <div class="hero-nap-bar" aria-label="Resumo de localização e contato">
                 <span class="hero-nap-item">{SVGS["map_pin"]} <strong>{esc(cfg["endereco"]["logradouro"])}, {esc(cfg["endereco"]["bairro"])}, {esc(cfg["endereco"]["cidade"])}/{esc(cfg["endereco"]["estado"])}</strong></span>
-                <span class="hero-nap-item">{SVGS["clock"]} Preparação física: todos os dias, 8h às 12h</span>
+                <span class="hero-nap-item">{SVGS["clock"]} Atendimento com horário agendado</span>
                 <span class="hero-nap-item">{SVGS["phone"]} <a href="tel:{cfg["contato"]["telefone_e164"]}" data-track="telefone" data-track-label="Home Hero Telefone">{esc(cfg["contato"]["telefone_display"])}</a></span>
             </div>
         </div>
@@ -666,8 +667,8 @@ def build_home(cfg: dict) -> str:
                 </article>
                 <article class="glass-card fade-up">
                     <div class="feature-icon">{SVGS["users"]}</div>
-                    <h3 class="feature-title">Preparação Física Diária</h3>
-                    <p class="feature-text">Treino funcional, fortalecimento e prevenção de lesões na Granja Viana todos os dias, das 8h às 12h, integrados à reabilitação.</p>
+                    <h3 class="feature-title">Preparação Física</h3>
+                    <p class="feature-text">Treino funcional, fortalecimento e prevenção de lesões na Granja Viana integrados à reabilitação e ao seu objetivo físico.</p>
                 </article>
             </div>
         </div>
@@ -722,7 +723,7 @@ def build_home(cfg: dict) -> str:
                         {img_tag(prefix, 'assets/img/wolf-postural-recovery-area-treino-visao-geral.webp', 'Área de preparação física integrada à clínica Blue Wolf na Granja Viana com rack, banco e estação de treino funcional')}
                     </div>
                     <div class="service-content">
-                        <span class="service-tag">Todos os dias · Das 8h às 12h</span>
+                        <span class="service-tag">Força · Funcional · Prevenção de Lesões</span>
                         <h3>Preparação Física em Cotia</h3>
                         <p>Fortalecimento muscular, treino funcional e prevenção de lesões com acompanhamento próximo para quem quer evoluir no esporte ou ganhar condicionamento com segurança.</p>
                         <a class="card-link" href="{rel_url(prefix, '/preparacao-fisica/')}">Conhecer a preparação física {SVGS["arrow_right"]}</a>
@@ -759,7 +760,7 @@ def build_home(cfg: dict) -> str:
                 </figure>
                 <figure class="gallery-item">
                     {img_tag(prefix, 'assets/img/wolf-postural-recovery-area-treino-logo-lobo.webp', 'Anilhas, barras e identidade visual do lobo azul na sala de treinamento da Blue Wolf em Cotia')}
-                    <figcaption>Equipamentos de fortalecimento e prevenção de lesões (todos os dias, 8h às 12h)</figcaption>
+                    <figcaption>Equipamentos de fortalecimento, treino funcional e prevenção de lesões</figcaption>
                 </figure>
                 <figure class="gallery-item">
                     {img_tag(prefix, 'assets/img/wolf-postural-recovery-macas-e-espelho-motivacional.webp', 'Estações individuais de atendimento de fisioterapia e recovery com espelho iluminado na Blue Wolf, Granja Viana')}
@@ -778,7 +779,7 @@ def build_home(cfg: dict) -> str:
                 </div>
                 <div class="pillar-card">
                     <h3>Fácil Acesso Regional</h3>
-                    <p>Localizada em Cotia, na Granja Viana, atendendo pacientes em um raio de 20 km com agendamento rápido pelo WhatsApp.</p>
+                    <p>Localizada em Cotia, na Granja Viana, atendendo pacientes da região com agendamento rápido pelo WhatsApp.</p>
                 </div>
             </div>
         </div>
@@ -788,7 +789,7 @@ def build_home(cfg: dict) -> str:
         <div class="container">
             <div class="section-header fade-up">
                 <h2 class="section-title">Atendimento em <span>Cotia e região</span></h2>
-                <p class="section-desc">Recebemos pacientes na Estrada da Aldeia, 699 (Granja Viana) vindos das principais cidades em um raio de até 20 km. Veja rotas e tempo médio de deslocamento:</p>
+                <p class="section-desc">Recebemos pacientes na Estrada da Aldeia, 699 (Granja Viana) vindos de Cotia e cidades vizinhas. Veja rotas e tempo médio de deslocamento:</p>
             </div>
             <div class="regions-grid fade-up">
                 {region_cards}
@@ -1120,7 +1121,7 @@ def build_recovery(cfg: dict) -> str:
 def build_preparacao_fisica(cfg: dict) -> str:
     prose = """
     <h2>Como funciona a preparação física na Blue Wolf?</h2>
-    <p>A preparação física na Blue Wolf acontece <strong>todos os dias, das 8h às 12h</strong>, em nossa unidade na Estrada da Aldeia, 699, na Granja Viana (Cotia/SP). Os treinos são estruturados a partir de uma avaliação inicial de movimento, força e histórico físico, buscando desenvolver capacidade funcional, resistência muscular e prevenção de sobrecargas para o esporte e para a vida diária.</p>
+    <p>A preparação física na Blue Wolf acontece em nossa unidade na Estrada da Aldeia, 699, na Granja Viana (Cotia/SP). Os treinos são estruturados a partir de uma avaliação inicial de movimento, força e histórico físico, buscando desenvolver capacidade funcional, resistência muscular e prevenção de sobrecargas para o esporte e para a vida diária.</p>
 
     <h2>Para quem a preparação física é indicada?</h2>
     <ul>
@@ -1138,13 +1139,13 @@ def build_preparacao_fisica(cfg: dict) -> str:
         <li><strong>Integração com a clínica:</strong> por estar dentro da própria estrutura da Blue Wolf, o acompanhamento conversa com a equipe de fisioterapia e <a href="../recovery/">recovery esportivo</a> sempre que necessário.</li>
     </ul>
 
-    <h2>Como iniciar na preparação física das 8h às 12h?</h2>
-    <p>O primeiro passo é agendar uma conversa e avaliação inicial pelo WhatsApp para entendermos seus objetivos, eventuais históricos de dor ou cirurgia e definir a melhor frequência semanal (por exemplo, duas, três ou mais vezes por semana dentro da janela diária das 8h às 12h). Venha com tênis adequado para treino, roupa esportiva e garrafa de água.</p>
+    <h2>Como iniciar na preparação física?</h2>
+    <p>O primeiro passo é agendar uma conversa e avaliação inicial pelo WhatsApp para entendermos seus objetivos, eventuais históricos de dor ou cirurgia e definir a melhor frequência semanal e os horários disponíveis para a sua rotina. Venha com tênis adequado para treino, roupa esportiva e garrafa de água.</p>
     """
     faqs = [
         (
-            "Em quais dias e horários acontece a preparação física na Blue Wolf?",
-            "A preparação física funciona todos os dias, das 8h às 12h, na Estrada da Aldeia, 699, Granja Viana, Cotia (SP). Entre em contato pelo WhatsApp para verificar a disponibilidade de horários e turmas/vagas.",
+            "Como agendar e consultar horários disponíveis para a preparação física?",
+            "A preparação física acontece presencialmente na Estrada da Aldeia, 699, Granja Viana, Cotia (SP). Entre em contato pelo WhatsApp (11) 92292-8000 para consultar a disponibilidade de horários e agendar sua avaliação inicial.",
         ),
         (
             "Preciso já ter condicionamento avançado para começar?",
@@ -1163,18 +1164,18 @@ def build_preparacao_fisica(cfg: dict) -> str:
         cfg,
         path="/preparacao-fisica/",
         title="Preparação Física em Cotia | Blue Wolf",
-        description="Preparação física na Granja Viana, Cotia, todos os dias das 8h às 12h: fortalecimento, treino funcional e prevenção de lesões. Agende pelo WhatsApp.",
-        h1="Preparação física na Granja Viana, todos os dias, das 8h às 12h",
+        description="Preparação física na Granja Viana, Cotia: fortalecimento, treino funcional e prevenção de lesões com acompanhamento técnico. Agende no WhatsApp.",
+        h1="Preparação física na Granja Viana, Cotia: força e prevenção",
         eyebrow="Força, Funcional & Prevenção · Granja Viana",
-        direct_answer="A preparação física da Blue Wolf acontece todos os dias, das 8h às 12h, na Granja Viana em Cotia (Estrada da Aldeia, 699), com foco em fortalecimento, treino funcional, prevenção de lesões e transição segura após a fisioterapia.",
+        direct_answer="A preparação física da Blue Wolf acontece na Granja Viana em Cotia (Estrada da Aldeia, 699), com foco em fortalecimento, treino funcional, prevenção de lesões e transição segura após a fisioterapia.",
         image_asset="assets/img/wolf-postural-recovery-area-treino-visao-geral.webp",
         image_alt="Área de preparação física com rack de força e treinamento funcional integrada à clínica Blue Wolf na Granja Viana, Cotia",
-        image_caption="Espaço de preparação física da Blue Wolf na Granja Viana (todos os dias, das 8h às 12h).",
+        image_caption="Espaço de preparação física e treinamento funcional da Blue Wolf na Granja Viana, em Cotia.",
         prose_html=prose,
         faqs=faqs,
         service_name="Preparação Física",
         service_type="Preparação Física e Treinamento Funcional",
-        wa_msg="Olá! Quero saber mais e agendar a preparação física (8h às 12h) na Blue Wolf.",
+        wa_msg="Olá! Quero saber mais e agendar a preparação física na Blue Wolf.",
     )
 
 
@@ -1290,8 +1291,8 @@ def build_faq_page(cfg: dict) -> str:
             "Não. O fisioterapeuta é profissional habilitado para realizar avaliação de primeiro contato. Caso você tenha exames de imagem ou encaminhamento médico (como em pós-operatórios), traga-os na primeira consulta.",
         ),
         (
-            "Quais são os horários da preparação física?",
-            "A preparação física na Granja Viana acontece todos os dias, das 8h às 12h. Fisioterapia, quiropraxia e recovery esportivo funcionam com agendamento prévio pelo WhatsApp (11) 92292-8000.",
+            "Como funcionam os horários de atendimento na Blue Wolf?",
+            "Os atendimentos de fisioterapia, quiropraxia, recovery esportivo e preparação física na Granja Viana funcionam com agendamento prévio. Consulte os horários disponíveis pelo WhatsApp (11) 92292-8000.",
         ),
         (
             "O que está incluído no recovery esportivo?",
@@ -1444,7 +1445,7 @@ def build_region_page(cfg: dict, r: dict) -> str:
         <li><a href="{rel_url(prefix, '/fisioterapia/')}"><strong>Fisioterapia ortopédica e esportiva:</strong></a> avaliação individual para dor lombar, cervical, joelho, ombro, pós-operatório e retorno ao esporte.</li>
         <li><a href="{rel_url(prefix, '/quiropraxia/')}"><strong>Quiropraxia:</strong></a> avaliação biomecânica da coluna e ajustes articulares com profissional habilitado.</li>
         <li><a href="{rel_url(prefix, '/recovery/')}"><strong>Recovery esportivo (recuperação pós-treino):</strong></a> botas de compressão pneumática (AVABOOTS), banheira de gelo (crioterapia) e eletroestimulação.</li>
-        <li><a href="{rel_url(prefix, '/preparacao-fisica/')}"><strong>Preparação física (todos os dias, 8h às 12h):</strong></a> fortalecimento, treino funcional e prevenção de lesões.</li>
+        <li><a href="{rel_url(prefix, '/preparacao-fisica/')}"><strong>Preparação física:</strong></a> fortalecimento, treino funcional e prevenção de lesões.</li>
     </ul>
 
     <h2>Mapa e rota até a unidade na Granja Viana</h2>
@@ -1592,7 +1593,7 @@ def build_404(cfg: dict) -> str:
                 <a class="region-card" href="/fisioterapia/"><strong>Fisioterapia em Cotia</strong><span>Avaliação e reabilitação individual</span></a>
                 <a class="region-card" href="/quiropraxia/"><strong>Quiropraxia</strong><span>Avaliação e ajustes na Granja Viana</span></a>
                 <a class="region-card" href="/recovery/"><strong>Recovery Esportivo</strong><span>Compressão, gelo e eletroestimulação</span></a>
-                <a class="region-card" href="/preparacao-fisica/"><strong>Preparação Física</strong><span>Todos os dias, das 8h às 12h</span></a>
+                <a class="region-card" href="/preparacao-fisica/"><strong>Preparação Física</strong><span>Fortalecimento, funcional e prevenção</span></a>
                 <a class="region-card" href="/equipe/"><strong>Equipe e CREFITO</strong><span>Conheça nossos profissionais</span></a>
                 <a class="region-card" href="/contato/"><strong>Contato e Como Chegar</strong><span>Estrada da Aldeia, 699</span></a>
             </div>
@@ -1713,7 +1714,7 @@ Sitemap: {dom}/sitemap.xml
 - [Fisioterapia em Cotia e Granja Viana]({dom}/fisioterapia/): fisioterapia ortopédica, esportiva, dor lombar e reabilitação pós-operatória com avaliação individual.
 - [Quiropraxia em Cotia (Granja Viana)]({dom}/quiropraxia/): avaliação clínica e ajustes articulares com profissional habilitado para dor nas costas e pescoço.
 - [Recovery Esportivo em Cotia]({dom}/recovery/): recuperação pós-treino com botas de compressão pneumática (AVABOOTS), banheira de gelo (crioterapia) e eletroestimulação.
-- [Preparação Física em Cotia]({dom}/preparacao-fisica/): fortalecimento, treino funcional e prevenção de lesões todos os dias, das 8h às 12h.
+- [Preparação Física em Cotia]({dom}/preparacao-fisica/): fortalecimento, treino funcional e prevenção de lesões com acompanhamento técnico.
 
 ## Confiança e contato
 - [Equipe e CREFITO]({dom}/equipe/): profissionais, formação e registros.
@@ -1721,7 +1722,7 @@ Sitemap: {dom}/sitemap.xml
 - [Contato e Como Chegar]({dom}/contato/): endereço completo, mapa e link direto de WhatsApp.
 - [Política de Privacidade (LGPD)]({dom}/politica-de-privacidade/): tratamento de dados pessoais e de saúde.
 
-## Regiões atendidas (raio aproximado de 20 km da Granja Viana)
+## Regiões atendidas (Cotia, Granja Viana e cidades vizinhas)
 {region_lines}
 """
     write_text("llms.txt", llms_txt)
