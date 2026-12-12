@@ -22,7 +22,7 @@ IMAGE_DIMS = {
     "assets/img/wolf-postural-recovery-recepcao-e-macas-03.webp": (960, 1280),
     "assets/img/wolf-postural-recovery-recepcao-e-macas-02.webp": (960, 1280),
     "assets/img/wolf-postural-recovery-macas-de-recuperacao.webp": (960, 1280),
-    "assets/img/wolf-postural-recovery-macas-detalhe.webp": (904, 1600),
+    "assets/img/wolf-postural-recovery-quiropraxia-granja-viana.webp": (543, 1024),
     "assets/img/wolf-postural-recovery-macas-e-espelho-motivacional.webp": (900, 1600),
     "assets/img/wolf-postural-recovery-botas-de-compressao.webp": (720, 1280),
     "assets/img/wolf-postural-recovery-sala-recuperacao-piscina-de-gelo.webp": (960, 1280),
@@ -780,7 +780,7 @@ def build_home(cfg: dict) -> str:
 
                 <article class="service-card fade-up">
                     <div class="service-img">
-                        {img_tag(prefix, 'assets/img/wolf-postural-recovery-macas-detalhe.webp', 'Macas acolchoadas e estrutura de atendimento individual para avaliação de coluna e quiropraxia na Blue Wolf, Granja Viana')}
+                        {img_tag(prefix, 'assets/img/wolf-postural-recovery-quiropraxia-granja-viana.webp', 'Atendimento individual de quiropraxia em maca específica na clínica Blue Wolf, Granja Viana, Cotia', css_class='img-focus-action')}
                     </div>
                     <div class="service-content">
                         <span class="service-tag">Coluna · Mobilidade · Dor nas costas e pescoço</span>
@@ -1126,9 +1126,9 @@ def build_quiropraxia(cfg: dict) -> str:
         h1="Quiropraxia em Cotia: avaliação e ajustes com profissional habilitado",
         eyebrow="Coluna & Mobilidade Articular · Granja Viana",
         direct_answer="A quiropraxia na Blue Wolf realiza avaliação individual e ajustes articulares conduzidos por profissional habilitado para dor nas costas, dor no pescoço e rigidez na coluna. O atendimento presencial acontece na Estrada da Aldeia, 699, Granja Viana, Cotia (SP).",
-        image_asset="assets/img/wolf-postural-recovery-macas-detalhe.webp",
-        image_alt="Macas acolchoadas e ambiente de atendimento individual para quiropraxia e avaliação da coluna na Blue Wolf, Granja Viana, Cotia",
-        image_caption="Estações preparadas para avaliação individual de coluna e ajustes articulares na Blue Wolf, em Cotia.",
+        image_asset="assets/img/wolf-postural-recovery-quiropraxia-granja-viana.webp",
+        image_alt="Profissional da Blue Wolf realizando atendimento de quiropraxia na coluna em maca específica na Granja Viana, Cotia",
+        image_caption="Atendimento individual de quiropraxia e mobilidade da coluna na clínica Blue Wolf, na Granja Viana.",
         prose_html=prose,
         faqs=faqs,
         service_name="Quiropraxia",
